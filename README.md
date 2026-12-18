@@ -24,8 +24,10 @@ Menores incluidos: As, Tres, Seis, Diez y Reina de cada palo (Bastos = rojo, Cop
 - `tarot_bebe_prompts.csv`: las 42 cartas en orden de presentación, con columnas de registro.
 - `referencia/`: imagen de El Sol aprobada, usada como referencia de estilo.
 - `originales/`: salidas del generador sin tocar.
+- `descartadas/`: intentos que no se usaron (se conservan por si sirven de referencia).
 - `finales/`: versiones aprobadas.
 - `impresion/`: PDF por fase.
+- `herramientas/etiquetar.py`: añade número romano y nombre a una carta generada sin texto (`python etiquetar.py entrada.png "XVIII" "LA LUNA" salida.png`; requiere Python y Pillow).
 - `diario.md`: bitácora de cuándo se mostró cada carta y cómo reaccionó.
 
 ## Formato de la carta
@@ -68,4 +70,4 @@ La seed y el identificador de generación no son lo mismo: si el generador no mu
 
 ## Respaldo
 
-Copia en la nube y una segunda copia física (disco o USB). Las imágenes no van a Git por su peso; el JSON, el CSV y los textos sí.
+Copia en la nube y una segunda copia física (disco o USB). Las imágenes (menos de 1 MB cada una) sí se guardan en el repositorio; la copia en la nube sigue siendo el segundo respaldo.
