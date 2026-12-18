@@ -1,6 +1,6 @@
 # Cartas de Tarot para recién nacida (0 a 3 meses)
 
-Set de 42 tarjetas de alto contraste basadas en el Tarot, generadas con IA y pensadas para mostrarse al bebé durante sus primeros 3 meses.
+Set de 42 tarjetas de alto contraste basadas en el Tarot, generadas con IA y pensadas para mostrarse al bebé durante sus primeros 3 meses. Cada carta lleva su número romano y su nombre para mantener el orden del mazo.
 
 ## Plan
 
@@ -28,6 +28,13 @@ Menores incluidos: As, Tres, Seis, Diez y Reina de cada palo (Bastos = rojo, Cop
 - `impresion/`: PDF por fase.
 - `diario.md`: bitácora de cuándo se mostró cada carta y cómo reaccionó.
 
+## Formato de la carta
+
+- Vertical 2:3 (mínimo 1024 x 1536 px), PNG, marco negro grueso con esquinas redondeadas.
+- Franja vacía arriba (número romano) y abajo (nombre), separadas del centro por una línea negra gruesa.
+- El generador produce la carta **sin texto**; el número y el nombre se añaden después, en lote, con una misma tipografía (campos `etiqueta.superior` y `etiqueta.inferior` del JSON).
+- Menores: As = I, 2 a 10 = II a X, Sota = XI, Caballero = XII, Reina = XIII, Rey = XIV.
+
 ## Convención de nombres
 
 `NN_id_nombre_vN.png`, por ejemplo `01_19_el-sol_v1.png`.
@@ -37,17 +44,22 @@ NN es el orden de presentación, id es el de la carta (0 a 77) y vN es la versi�
 
 1. Generar El Sol con el prompt maestro y guardarlo en `referencia/`.
 2. Para cada carta, tomar `prompt_en` o `prompt_es` del CSV y usar la referencia como guía de estilo (misma seed si el generador lo permite).
-3. Guardar el resultado en `originales/` con su nombre y anotar en el CSV: generador, modelo, seed, fecha y el prompt final si cambió.
-4. Elegir la mejor versión, copiarla a `finales/` y anotarla en `version_elegida`.
+3. Guardar el resultado en `originales/` con su nombre y anotar el registro (ver abajo).
+4. Añadir número romano y nombre a la imagen, guardarla en `finales/` y anotar `version_elegida`.
 5. Al terminar cada fase, exportar un PDF a `impresion/`.
+
+## Registro de cada imagen
+
+El JSON (`registro`) y el CSV guardan, por carta: estado (pendiente, generada, aprobada), archivo original y final, generador, modelo, seed, id de generación, resolución, formato, versión, fecha, prompt usado y notas.
+La seed y el identificador de generación no son lo mismo: si el generador no muestra la seed, se deja vacía en lugar de inventarla. Si un dato no se puede verificar, se anota "No verificado".
 
 ## Parámetros de estilo (rellenar)
 
 - Generador y modelo:
 - Seed de la referencia:
-- Resolución de salida: cuadrado, mínimo 2048 x 2048 px, PNG
+- Resolución de salida: vertical 2:3, mínimo 1024 x 1536 px, PNG
 - Prompt maestro blanco y negro: ver `tarot_bebe.json` > `proyecto` > `prompt_maestro`
-- Prompt negativo: texto, letras, números, sombras, degradados, texturas, detalles finos, fondo gris
+- Prompt negativo: text, letters, numbers, thin lines, flowers, eyelashes, fine details, shadows, gradients, gray background
 
 ## Aprendizajes
 
