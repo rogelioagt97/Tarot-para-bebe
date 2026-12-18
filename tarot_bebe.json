@@ -1,0 +1,2591 @@
+{
+  "mazo": "Tarot",
+  "version": "2.0",
+  "proyecto": {
+    "titulo": "Cartas de Tarot para recién nacida (0 a 3 meses)",
+    "descripcion": "Set de 42 tarjetas de alto contraste basadas en el Tarot: 22 Arcanos Mayores en blanco y negro y 20 Arcanos Menores con rojo y amarillo. Los textos originales de cada carta se conservan; el bloque 'bebe' de cada carta añade orden de presentación, símbolo simplificado, frase para leer en voz alta y prompts para el generador de imágenes.",
+    "plan": [
+      {
+        "fase": "blanco_negro",
+        "semanas": "1-7 (días 1-44)",
+        "cartas": 22,
+        "ritmo": "una carta cada 2 días",
+        "nota": "Mostrar la misma carta varias veces al día, a 20-30 cm del bebé."
+      },
+      {
+        "fase": "color",
+        "semanas": "7-13 (días 45-91)",
+        "cartas": 20,
+        "ritmo": "una carta cada 2-3 días",
+        "nota": "Menores con rojo y amarillo siempre con contorno negro grueso; los Ases de los 4 palos primero."
+      },
+      {
+        "fase": "repaso",
+        "semanas": "13 en adelante",
+        "cartas": 42,
+        "ritmo": "rotar las ya vistas",
+        "nota": "Los bebés reconocen más por repetición que por novedad."
+      }
+    ],
+    "prompt_maestro": {
+      "blanco_negro_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: [símbolo]. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+      "blanco_negro_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: [symbol]. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it.",
+      "color_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, [relleno de color del palo], una sola figura central: [símbolo]. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+      "color_en": "Square card for a baby, pure white background, thick uniform black outline, [palo color fill], a single central figure: [symbol]. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it.",
+      "negativo_es": "texto, letras, números, sombras, degradados, texturas, detalles finos, fondo gris",
+      "negativo_en": "text, letters, numbers, shadows, gradients, textures, fine details, gray background"
+    },
+    "colores_por_palo": {
+      "Bastos": "relleno plano rojo",
+      "Copas": "relleno plano amarillo",
+      "Espadas": "solo negro y blanco, sin otros colores",
+      "Oros": "relleno plano amarillo con la estrella negra"
+    },
+    "consejos": [
+      "Genera primero El Sol y úsalo como imagen de referencia de estilo para las demás; si tu generador lo permite, fija la semilla (seed).",
+      "El amarillo sobre blanco casi no contrasta: conserva siempre el contorno negro grueso.",
+      "Si una imagen sale cargada, añade: 'simplify to one element and thicken the outlines'.",
+      "Los campos 'ilustracion' describen la carta clásica (adulta); para el generador usa 'bebe.prompt_es' o 'bebe.prompt_en'."
+    ]
+  },
+  "cartas": [
+    {
+      "id": 0,
+      "valor": "0",
+      "nombre": "El Loco",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "inicio",
+        "libertad",
+        "espontaneidad",
+        "fe",
+        "riesgo"
+      ],
+      "descripcion": "Representa nuevos comienzos, la inocencia y la confianza en el camino. Invita a dar el primer paso sin miedo.",
+      "elemento": "Aire",
+      "correspondencia_astrologica": "Urano",
+      "ilustracion": "Un joven caminando al borde de un precipicio, con un hatillo al hombro, una rosa blanca en la mano y un perro blanco a sus pies, bajo un sol brillante.",
+      "bebe": {
+        "orden": 6,
+        "fase": "blanco_negro",
+        "semana": 2,
+        "dia_inicio": 11,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una figura redonda y pequeña dando un paso, con un sol grande detrás",
+        "simbolo_en": "a small round figure taking one step, with a large sun behind it",
+        "frase_padres": "El Loco: cada día, un paso nuevo.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una figura redonda y pequeña dando un paso, con un sol grande detrás. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a small round figure taking one step, with a large sun behind it. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 1,
+      "valor": "1",
+      "nombre": "El Mago",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "manifestación",
+        "poder",
+        "habilidad",
+        "acción",
+        "voluntad"
+      ],
+      "descripcion": "Simboliza el poder de crear y manifestar. Tienes todas las herramientas necesarias para lograr tus objetivos.",
+      "elemento": "Aire",
+      "correspondencia_astrologica": "Mercurio",
+      "ilustracion": "Un hombre de pie ante una mesa con cuatro objetos sagrados (copa, espada, basto y oro), con un brazo levantado señalando al cielo y el otro hacia la tierra, sobre su cabeza el símbolo del infinito.",
+      "bebe": {
+        "orden": 7,
+        "fase": "blanco_negro",
+        "semana": 2,
+        "dia_inicio": 13,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una mano abierta con una estrella grande encima",
+        "simbolo_en": "an open hand with a large star above it",
+        "frase_padres": "El Mago: tienes todo lo que necesitas.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una mano abierta con una estrella grande encima. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: an open hand with a large star above it. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 2,
+      "valor": "2",
+      "nombre": "La Sacerdotisa",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "intuición",
+        "misterio",
+        "sabiduría",
+        "inconsciente",
+        "secretos"
+      ],
+      "descripcion": "Habla de la sabiduría interior, la intuición y lo que aún no se revela. Escucha tu voz interna.",
+      "elemento": "Agua",
+      "correspondencia_astrologica": "Luna",
+      "ilustracion": "Una mujer sentada entre dos columnas, una negra y una blanca, con un pergamino en el regazo, una luna creciente a sus pies y un velo con granadas detrás de ella.",
+      "bebe": {
+        "orden": 8,
+        "fase": "blanco_negro",
+        "semana": 3,
+        "dia_inicio": 15,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una luna creciente grande entre dos columnas gruesas, una negra y una blanca",
+        "simbolo_en": "a large crescent moon between two thick columns, one black and one white",
+        "frase_padres": "La Sacerdotisa: escuchamos en silencio, contigo.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una luna creciente grande entre dos columnas gruesas, una negra y una blanca. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large crescent moon between two thick columns, one black and one white. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 3,
+      "valor": "3",
+      "nombre": "La Emperatriz",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "abundancia",
+        "fertilidad",
+        "creatividad",
+        "naturaleza",
+        "cuidado"
+      ],
+      "descripcion": "Representa la abundancia, la creatividad y el cuidado. Es un momento de crecimiento y prosperidad.",
+      "elemento": "Tierra",
+      "correspondencia_astrologica": "Venus",
+      "ilustracion": "Una mujer coronada de estrellas, sentada en un trono con cojines, sosteniendo un cetro, rodeada de trigo maduro y un río, con el símbolo de Venus a su lado.",
+      "bebe": {
+        "orden": 9,
+        "fase": "blanco_negro",
+        "semana": 3,
+        "dia_inicio": 17,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "un corazón grande con una corona sencilla",
+        "simbolo_en": "a large heart with a simple crown",
+        "frase_padres": "La Emperatriz: el cuidado y el amor que te rodean.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: un corazón grande con una corona sencilla. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large heart with a simple crown. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 4,
+      "valor": "4",
+      "nombre": "El Emperador",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "autoridad",
+        "estructura",
+        "estabilidad",
+        "poder",
+        "orden"
+      ],
+      "descripcion": "Simboliza el orden, la autoridad y la estabilidad. Es momento de establecer límites y estructuras.",
+      "elemento": "Fuego",
+      "correspondencia_astrologica": "Aries",
+      "ilustracion": "Un hombre barbado sentado en un trono de piedra con cabezas de carnero, sosteniendo un cetro y un globo, con montañas áridas detrás de él.",
+      "bebe": {
+        "orden": 10,
+        "fase": "blanco_negro",
+        "semana": 3,
+        "dia_inicio": 19,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "un cuadrado grueso con una corona simple encima",
+        "simbolo_en": "a thick square with a simple crown on top",
+        "frase_padres": "El Emperador: aquí estás segura.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: un cuadrado grueso con una corona simple encima. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a thick square with a simple crown on top. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 5,
+      "valor": "5",
+      "nombre": "El Hierofante",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "tradición",
+        "enseñanza",
+        "espiritualidad",
+        "conformidad",
+        "guía"
+      ],
+      "descripcion": "Representa la tradición, la enseñanza y las creencias. Busca guía en lo establecido o comparte tu sabiduría.",
+      "elemento": "Tierra",
+      "correspondencia_astrologica": "Tauro",
+      "ilustracion": "Un sumo sacerdote sentado entre dos columnas, con una triple corona, bendiciendo con una mano y sosteniendo un báculo con la otra, ante dos discípulos arrodillados.",
+      "bebe": {
+        "orden": 11,
+        "fase": "blanco_negro",
+        "semana": 3,
+        "dia_inicio": 21,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una llave grande",
+        "simbolo_en": "a large key",
+        "frase_padres": "El Hierofante: aprenderás mucho, paso a paso.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una llave grande. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large key. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 6,
+      "valor": "6",
+      "nombre": "Los Enamorados",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "amor",
+        "elección",
+        "unión",
+        "armonía",
+        "valores"
+      ],
+      "descripcion": "Habla de elecciones importantes, relaciones y armonía. Sigue tus valores y tu corazón.",
+      "elemento": "Aire",
+      "correspondencia_astrologica": "Géminis",
+      "ilustracion": "Un hombre y una mujer desnudos bajo un sol radiante, con el arcángel Rafael flotando arriba, un árbol con una serpiente junto a la mujer y un árbol con doce llamas junto al hombre.",
+      "bebe": {
+        "orden": 12,
+        "fase": "blanco_negro",
+        "semana": 4,
+        "dia_inicio": 23,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "dos círculos grandes unidos por un corazón",
+        "simbolo_en": "two large circles joined by a heart",
+        "frase_padres": "Los Enamorados: naciste del amor.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: dos círculos grandes unidos por un corazón. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: two large circles joined by a heart. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 7,
+      "valor": "7",
+      "nombre": "El Carro",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "victoria",
+        "voluntad",
+        "control",
+        "determinación",
+        "avance"
+      ],
+      "descripcion": "Simboliza el triunfo a través de la determinación y el control. Mantén el rumbo hacia tu meta.",
+      "elemento": "Agua",
+      "correspondencia_astrologica": "Cáncer",
+      "ilustracion": "Un guerrero con armadura en un carro tirado por dos esfinges, una negra y una blanca, bajo un dosel estrellado, con una ciudad al fondo.",
+      "bebe": {
+        "orden": 13,
+        "fase": "blanco_negro",
+        "semana": 4,
+        "dia_inicio": 25,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "un carrito de dos ruedas grandes",
+        "simbolo_en": "a small cart with two large wheels",
+        "frase_padres": "El Carro: avanzamos juntos.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: un carrito de dos ruedas grandes. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a small cart with two large wheels. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 8,
+      "valor": "8",
+      "nombre": "La Fuerza",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "valentía",
+        "paciencia",
+        "compasión",
+        "control interior",
+        "confianza"
+      ],
+      "descripcion": "Representa la fuerza interior, la paciencia y el dominio de uno mismo. La verdadera fuerza es la serenidad.",
+      "elemento": "Fuego",
+      "correspondencia_astrologica": "Leo",
+      "ilustracion": "Una mujer con un vestido blanco que cierra suavemente las fauces de un león, con el símbolo del infinito sobre su cabeza y flores en el cabello.",
+      "bebe": {
+        "orden": 14,
+        "fase": "blanco_negro",
+        "semana": 4,
+        "dia_inicio": 27,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una cara de león sonriente de líneas simples",
+        "simbolo_en": "a smiling lion face with simple lines",
+        "frase_padres": "La Fuerza: tu fuerza es suave y valiente.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una cara de león sonriente de líneas simples. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a smiling lion face with simple lines. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 9,
+      "valor": "9",
+      "nombre": "El Ermitaño",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "introspección",
+        "soledad",
+        "sabiduría",
+        "búsqueda",
+        "guía interior"
+      ],
+      "descripcion": "Invita a la reflexión y la búsqueda interior. Es tiempo de retirarse para encontrar respuestas.",
+      "elemento": "Tierra",
+      "correspondencia_astrologica": "Virgo",
+      "ilustracion": "Un anciano barbado con una capa y un farol en la mano, caminando solo por una montaña nevada, apoyado en un bastón.",
+      "bebe": {
+        "orden": 15,
+        "fase": "blanco_negro",
+        "semana": 5,
+        "dia_inicio": 29,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una linterna grande con un círculo de luz alrededor",
+        "simbolo_en": "a large lantern with a circle of light around it",
+        "frase_padres": "El Ermitaño: una lucecita que te acompaña.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una linterna grande con un círculo de luz alrededor. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large lantern with a circle of light around it. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 10,
+      "valor": "10",
+      "nombre": "La Rueda de la Fortuna",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "destino",
+        "ciclos",
+        "cambio",
+        "suerte",
+        "movimiento"
+      ],
+      "descripcion": "Simboliza los ciclos de la vida, el destino y los cambios inevitables. Todo está en movimiento.",
+      "elemento": "Fuego",
+      "correspondencia_astrologica": "Júpiter",
+      "ilustracion": "Una gran rueda con letras y símbolos, rodeada por la esfinge en la cima, una serpiente descendiendo y Anubis ascendiendo; en las cuatro esquinas, sobre nubes, criaturas aladas leen libros.",
+      "bebe": {
+        "orden": 5,
+        "fase": "blanco_negro",
+        "semana": 2,
+        "dia_inicio": 9,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una rueda grande con 8 rayos gruesos",
+        "simbolo_en": "a large wheel with 8 thick spokes",
+        "frase_padres": "La Rueda de la Fortuna: todo gira, y siempre estamos contigo.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una rueda grande con 8 rayos gruesos. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large wheel with 8 thick spokes. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 11,
+      "valor": "11",
+      "nombre": "La Justicia",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "equilibrio",
+        "verdad",
+        "justicia",
+        "causa y efecto",
+        "responsabilidad"
+      ],
+      "descripcion": "Habla de equilibrio, honestidad y karma. Tus acciones tienen consecuencias; actúa con integridad.",
+      "elemento": "Aire",
+      "correspondencia_astrologica": "Libra",
+      "ilustracion": "Una mujer sentada entre dos columnas, sosteniendo una espada en una mano y una balanza en la otra, con una corona y un velo.",
+      "bebe": {
+        "orden": 16,
+        "fase": "blanco_negro",
+        "semana": 5,
+        "dia_inicio": 31,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una balanza simétrica con dos platos redondos",
+        "simbolo_en": "a symmetrical scale with two round pans",
+        "frase_padres": "La Justicia: todo en equilibrio.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una balanza simétrica con dos platos redondos. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a symmetrical scale with two round pans. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 12,
+      "valor": "12",
+      "nombre": "El Colgado",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "pausa",
+        "entrega",
+        "nueva perspectiva",
+        "sacrificio",
+        "suspensión"
+      ],
+      "descripcion": "Representa la pausa necesaria para ver las cosas desde otro ángulo. A veces hay que soltar para avanzar.",
+      "elemento": "Agua",
+      "correspondencia_astrologica": "Neptuno",
+      "ilustracion": "Un hombre colgado boca abajo de un árbol por un pie, con la otra pierna cruzada, las manos a la espalda y un halo de luz alrededor de su cabeza.",
+      "bebe": {
+        "orden": 17,
+        "fase": "blanco_negro",
+        "semana": 5,
+        "dia_inicio": 33,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una figura simple y sonriente de cabeza para abajo",
+        "simbolo_en": "a simple smiling figure upside down",
+        "frase_padres": "El Colgado: a veces todo se ve distinto, ¡y es divertido!",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una figura simple y sonriente de cabeza para abajo. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a simple smiling figure upside down. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 13,
+      "valor": "13",
+      "nombre": "La Muerte",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "transformación",
+        "final",
+        "renacimiento",
+        "cambio profundo",
+        "cierre"
+      ],
+      "descripcion": "Simboliza el fin de una etapa y el renacimiento. Es una transformación profunda, no necesariamente literal.",
+      "elemento": "Agua",
+      "correspondencia_astrologica": "Escorpio",
+      "ilustracion": "Un esqueleto con armadura negra montando un caballo blanco, portando una bandera con una rosa blanca, ante personas que yacen o suplican, con un sol naciente entre dos torres.",
+      "bebe": {
+        "orden": 18,
+        "fase": "blanco_negro",
+        "semana": 5,
+        "dia_inicio": 35,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una mariposa grande de alas simétricas",
+        "simbolo_en": "a large butterfly with symmetrical wings",
+        "frase_padres": "La Muerte: la mariposa que cambia y crece, como tú.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una mariposa grande de alas simétricas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large butterfly with symmetrical wings. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 14,
+      "valor": "14",
+      "nombre": "La Templanza",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "equilibrio",
+        "moderación",
+        "paciencia",
+        "armonía",
+        "sanación"
+      ],
+      "descripcion": "Invita a la moderación, la paciencia y el equilibrio. Busca la armonía entre extremos.",
+      "elemento": "Fuego",
+      "correspondencia_astrologica": "Sagitario",
+      "ilustracion": "Un ángel con alas que vierte agua de una copa a otra, con un pie en la tierra y otro en el agua, y un camino hacia las montañas al fondo.",
+      "bebe": {
+        "orden": 19,
+        "fase": "blanco_negro",
+        "semana": 6,
+        "dia_inicio": 37,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "dos copas grandes con un arco de agua entre ellas",
+        "simbolo_en": "two large cups with an arc of water between them",
+        "frase_padres": "La Templanza: con calma y con cariño.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: dos copas grandes con un arco de agua entre ellas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: two large cups with an arc of water between them. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 15,
+      "valor": "15",
+      "nombre": "El Diablo",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "tentación",
+        "apego",
+        "sombra",
+        "adicción",
+        "materialismo"
+      ],
+      "descripcion": "Representa los apegos, las tentaciones y la sombra. Reconoce qué te ata para liberarte.",
+      "elemento": "Tierra",
+      "correspondencia_astrologica": "Capricornio",
+      "ilustracion": "Una figura demoníaca con cuernos y alas de murciélago, sentada sobre un pedestal, con dos personas encadenadas a sus pies y una antorcha invertida.",
+      "bebe": {
+        "orden": 21,
+        "fase": "blanco_negro",
+        "semana": 6,
+        "dia_inicio": 41,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una cadena grande de tres eslabones, abiertos y sueltos",
+        "simbolo_en": "a large chain of three open, loose links",
+        "frase_padres": "El Diablo: lo que nos ata se puede soltar.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una cadena grande de tres eslabones, abiertos y sueltos. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large chain of three open, loose links. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 16,
+      "valor": "16",
+      "nombre": "La Torre",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "ruptura",
+        "revelación",
+        "caos",
+        "liberación",
+        "cambio súbito"
+      ],
+      "descripcion": "Simboliza una ruptura repentina que derriba estructuras falsas. Después del caos viene la liberación.",
+      "elemento": "Fuego",
+      "correspondencia_astrologica": "Marte",
+      "ilustracion": "Una torre alta golpeada por un rayo, con una corona que cae, llamas y dos personas precipitándose al vacío, bajo un cielo oscuro.",
+      "bebe": {
+        "orden": 22,
+        "fase": "blanco_negro",
+        "semana": 7,
+        "dia_inicio": 43,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una torre alta con un rayo en zigzag",
+        "simbolo_en": "a tall tower with a zigzag lightning bolt",
+        "frase_padres": "La Torre: aunque truene, estamos contigo.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una torre alta con un rayo en zigzag. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a tall tower with a zigzag lightning bolt. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 17,
+      "valor": "17",
+      "nombre": "La Estrella",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "esperanza",
+        "inspiración",
+        "renovación",
+        "fe",
+        "serenidad"
+      ],
+      "descripcion": "Habla de esperanza, inspiración y sanación. Después de la tormenta, llega la calma y la luz.",
+      "elemento": "Aire",
+      "correspondencia_astrologica": "Acuario",
+      "ilustracion": "Una mujer desnuda arrodillada junto a un estanque, vertiendo agua de dos jarras, bajo un cielo con una estrella grande y siete estrellas pequeñas.",
+      "bebe": {
+        "orden": 3,
+        "fase": "blanco_negro",
+        "semana": 1,
+        "dia_inicio": 5,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una estrella grande de ocho puntas rodeada de siete puntos redondos",
+        "simbolo_en": "a large eight-pointed star surrounded by seven round dots",
+        "frase_padres": "La Estrella: eres nuestra luz.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una estrella grande de ocho puntas rodeada de siete puntos redondos. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large eight-pointed star surrounded by seven round dots. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 18,
+      "valor": "18",
+      "nombre": "La Luna",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "ilusión",
+        "miedo",
+        "intuición",
+        "inconsciente",
+        "confusión"
+      ],
+      "descripcion": "Representa lo oculto, los miedos y las ilusiones. Confía en tu intuición para atravesar la oscuridad.",
+      "elemento": "Agua",
+      "correspondencia_astrologica": "Piscis",
+      "ilustracion": "Una luna creciente con rostro en el cielo, dos torres, un perro y un lobo aullando, y un cangrejo saliendo del agua.",
+      "bebe": {
+        "orden": 2,
+        "fase": "blanco_negro",
+        "semana": 1,
+        "dia_inicio": 3,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una luna llena grande con cara serena y dormida",
+        "simbolo_en": "a large full moon with a calm sleeping face",
+        "frase_padres": "La Luna: la luna te cuida mientras duermes.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: una luna llena grande con cara serena y dormida. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large full moon with a calm sleeping face. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 19,
+      "valor": "19",
+      "nombre": "El Sol",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "éxito",
+        "alegría",
+        "vitalidad",
+        "claridad",
+        "logro"
+      ],
+      "descripcion": "Simboliza el éxito, la alegría y la claridad. Es un momento de plenitud y reconocimiento.",
+      "elemento": "Fuego",
+      "correspondencia_astrologica": "Sol",
+      "ilustracion": "Un sol radiante con rostro, un niño desnudo montando un caballo blanco, con una bandera roja, y girasoles detrás de un muro.",
+      "bebe": {
+        "orden": 1,
+        "fase": "blanco_negro",
+        "semana": 1,
+        "dia_inicio": 1,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "un sol grande y redondo con cara sonriente y 8 rayos gruesos y cortos",
+        "simbolo_en": "a large round sun with a smiling face and 8 thick short rays",
+        "frase_padres": "El Sol: la alegría de que estés aquí.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: un sol grande y redondo con cara sonriente y 8 rayos gruesos y cortos. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large round sun with a smiling face and 8 thick short rays. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 20,
+      "valor": "20",
+      "nombre": "El Juicio",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "renacimiento",
+        "despertar",
+        "evaluación",
+        "llamada",
+        "absolución"
+      ],
+      "descripcion": "Invita a la reflexión y al despertar. Es momento de evaluar tu vida y responder a un llamado interior.",
+      "elemento": "Fuego",
+      "correspondencia_astrologica": "Plutón",
+      "ilustracion": "Un ángel con trompeta en las nubes, personas resucitando de sus tumbas con los brazos levantados, y montañas al fondo.",
+      "bebe": {
+        "orden": 20,
+        "fase": "blanco_negro",
+        "semana": 6,
+        "dia_inicio": 39,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "un cuerno grande con ondas de sonido",
+        "simbolo_en": "a large horn with sound waves",
+        "frase_padres": "El Juicio: ¡despierta, hola mundo!",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: un cuerno grande con ondas de sonido. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large horn with sound waves. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 21,
+      "valor": "21",
+      "nombre": "El Mundo",
+      "arcano": "Mayor",
+      "palabras_clave": [
+        "culminación",
+        "logro",
+        "plenitud",
+        "viaje",
+        "integración"
+      ],
+      "descripcion": "Representa la culminación de un ciclo y la plenitud. Has alcanzado la meta; celebra y prepárate para un nuevo comienzo.",
+      "elemento": "Tierra",
+      "correspondencia_astrologica": "Saturno",
+      "ilustracion": "Una figura danzante dentro de una corona de laurel, sosteniendo dos bastones, rodeada por cuatro criaturas aladas en las esquinas.",
+      "bebe": {
+        "orden": 4,
+        "fase": "blanco_negro",
+        "semana": 1,
+        "dia_inicio": 7,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "un círculo grande y grueso con un corazón en el centro",
+        "simbolo_en": "a large thick circle with a heart in the center",
+        "frase_padres": "El Mundo: todo un mundo te espera, y aquí estamos.",
+        "prompt_es": "Tarjeta cuadrada para recién nacido, fondo blanco puro, trazo negro grueso y uniforme, una sola figura central: un círculo grande y grueso con un corazón en el centro. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a newborn baby, pure white background, thick uniform black outline, a single central figure: a large thick circle with a heart in the center. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 22,
+      "valor": "As",
+      "nombre": "As de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "chispa",
+        "inicio",
+        "inspiración",
+        "potencial",
+        "acción"
+      ],
+      "descripcion": "Una nueva chispa de creatividad o acción. El impulso inicial de un proyecto o pasión.",
+      "elemento": "Fuego",
+      "ilustracion": "Una mano que sale de una nube sosteniendo un bastón con brotes verdes, con un paisaje de colinas y un castillo al fondo.",
+      "bebe": {
+        "orden": 23,
+        "fase": "color",
+        "semana": 7,
+        "dia_inicio": 45,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "un bastón grueso con una hojita",
+        "simbolo_en": "one thick wand with one small leaf",
+        "frase_padres": "As de Bastos: el primero, un comienzo, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: un bastón grueso con una hojita. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: one thick wand with one small leaf. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 23,
+      "valor": "2",
+      "nombre": "Dos de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "planificación",
+        "decisión",
+        "horizonte",
+        "elección",
+        "expansión"
+      ],
+      "descripcion": "Momento de planificar y mirar hacia el futuro. Tienes el mundo en tus manos, pero debes elegir un camino.",
+      "elemento": "Fuego",
+      "ilustracion": "Un hombre sosteniendo un globo terráqueo en una mano y un bastón en la otra, mirando desde una muralla hacia el mar y las montañas.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "dos bastones gruesos con una hojita, bien separados",
+        "simbolo_en": "two thick wands with one small leaf each, well spaced",
+        "frase_padres": "Dos de Bastos: dos, siempre juntos, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: dos bastones gruesos con una hojita, bien separados. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: two thick wands with one small leaf each, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 24,
+      "valor": "3",
+      "nombre": "Tres de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "progreso",
+        "visión",
+        "expansión",
+        "espera",
+        "logro inicial"
+      ],
+      "descripcion": "Los planes comienzan a tomar forma. Es un momento de mirar hacia adelante y expandir horizontes.",
+      "elemento": "Fuego",
+      "ilustracion": "Un hombre de espaldas mirando hacia el mar, con tres bastones clavados en la tierra, barcos navegando y montañas al fondo.",
+      "bebe": {
+        "orden": 27,
+        "fase": "color",
+        "semana": 8,
+        "dia_inicio": 54,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "tres bastones gruesos con una hojita, bien separados",
+        "simbolo_en": "three thick wands with one small leaf each, well spaced",
+        "frase_padres": "Tres de Bastos: tres, creciendo, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: tres bastones gruesos con una hojita, bien separados. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: three thick wands with one small leaf each, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 25,
+      "valor": "4",
+      "nombre": "Cuatro de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "celebración",
+        "hogar",
+        "estabilidad",
+        "logro",
+        "armonía"
+      ],
+      "descripcion": "Celebración y estabilidad. Un logro importante o la consolidación de un hogar o proyecto.",
+      "elemento": "Fuego",
+      "ilustracion": "Cuatro bastones con una guirnalda de flores, dos personas celebrando con ramos de flores, y un castillo al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "cuatro bastones gruesos con una hojita, bien separados",
+        "simbolo_en": "four thick wands with one small leaf each, well spaced",
+        "frase_padres": "Cuatro de Bastos: cuatro, seguros en casa, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: cuatro bastones gruesos con una hojita, bien separados. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: four thick wands with one small leaf each, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 26,
+      "valor": "5",
+      "nombre": "Cinco de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "conflicto",
+        "competencia",
+        "desacuerdo",
+        "tensión",
+        "desafío"
+      ],
+      "descripcion": "Conflicto o competencia. Varias personas o ideas compiten por la misma meta; es necesario encontrar un terreno común.",
+      "elemento": "Fuego",
+      "ilustracion": "Cinco jóvenes con bastones en alto, en una lucha o competencia, con un cielo claro y colinas al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "cinco bastones gruesos con una hojita, bien separados",
+        "simbolo_en": "five thick wands with one small leaf each, well spaced",
+        "frase_padres": "Cinco de Bastos: cinco, manos abiertas, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: cinco bastones gruesos con una hojita, bien separados. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: five thick wands with one small leaf each, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 27,
+      "valor": "6",
+      "nombre": "Seis de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "victoria",
+        "reconocimiento",
+        "éxito",
+        "orgullo",
+        "apoyo"
+      ],
+      "descripcion": "Victoria y reconocimiento público. Tu esfuerzo es valorado y celebrado por los demás.",
+      "elemento": "Fuego",
+      "ilustracion": "Un jinete con una corona de laurel en un caballo blanco, sosteniendo un bastón con una guirnalda, rodeado de personas que lo aclaman.",
+      "bebe": {
+        "orden": 31,
+        "fase": "color",
+        "semana": 9,
+        "dia_inicio": 63,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "seis bastones gruesos con una hojita, bien separados",
+        "simbolo_en": "six thick wands with one small leaf each, well spaced",
+        "frase_padres": "Seis de Bastos: seis, compartimos, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: seis bastones gruesos con una hojita, bien separados. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: six thick wands with one small leaf each, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 28,
+      "valor": "7",
+      "nombre": "Siete de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "defensa",
+        "perseverancia",
+        "desafío",
+        "posición",
+        "coraje"
+      ],
+      "descripcion": "Defensa de tu posición. Mantente firme y persevera ante la oposición o los desafíos.",
+      "elemento": "Fuego",
+      "ilustracion": "Un hombre en lo alto de una colina defendiéndose con un bastón contra otros seis bastones que se alzan hacia él.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "siete bastones gruesos con una hojita, en dos filas ordenadas",
+        "simbolo_en": "seven thick wands with one small leaf each, in two neat rows",
+        "frase_padres": "Siete de Bastos: siete, con calma y paciencia, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: siete bastones gruesos con una hojita, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: seven thick wands with one small leaf each, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 29,
+      "valor": "8",
+      "nombre": "Ocho de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "velocidad",
+        "movimiento",
+        "noticias",
+        "acción rápida",
+        "progreso"
+      ],
+      "descripcion": "Movimiento rápido y noticias. Las cosas se aceleran; es momento de actuar con rapidez.",
+      "elemento": "Fuego",
+      "ilustracion": "Ocho bastones volando por el aire en diagonal, con un paisaje de colinas y un río debajo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "ocho bastones gruesos con una hojita, en dos filas ordenadas",
+        "simbolo_en": "eight thick wands with one small leaf each, in two neat rows",
+        "frase_padres": "Ocho de Bastos: ocho, en movimiento, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: ocho bastones gruesos con una hojita, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: eight thick wands with one small leaf each, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 30,
+      "valor": "9",
+      "nombre": "Nueve de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "resistencia",
+        "persistencia",
+        "defensa",
+        "experiencia",
+        "cautela"
+      ],
+      "descripcion": "Resistencia y persistencia. Has llegado lejos; mantente en guardia pero confía en tu experiencia.",
+      "elemento": "Fuego",
+      "ilustracion": "Un hombre con la cabeza vendada sosteniendo un bastón, con ocho bastones detrás de él como una empalizada.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "nueve bastones gruesos con una hojita, en dos filas ordenadas",
+        "simbolo_en": "nine thick wands with one small leaf each, in two neat rows",
+        "frase_padres": "Nueve de Bastos: nueve, casi llegamos, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: nueve bastones gruesos con una hojita, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: nine thick wands with one small leaf each, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 31,
+      "valor": "10",
+      "nombre": "Diez de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "carga",
+        "responsabilidad",
+        "agotamiento",
+        "deber",
+        "sobrecarga"
+      ],
+      "descripcion": "Carga pesada y responsabilidad. Estás llevando demasiado; es momento de delegar o soltar.",
+      "elemento": "Fuego",
+      "ilustracion": "Un hombre cargando un haz de diez bastones con dificultad, caminando hacia una ciudad al fondo.",
+      "bebe": {
+        "orden": 35,
+        "fase": "color",
+        "semana": 11,
+        "dia_inicio": 73,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "diez bastones gruesos con una hojita, en dos filas ordenadas",
+        "simbolo_en": "ten thick wands with one small leaf each, in two neat rows",
+        "frase_padres": "Diez de Bastos: diez, todo completo, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: diez bastones gruesos con una hojita, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: ten thick wands with one small leaf each, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 32,
+      "valor": "Sota",
+      "nombre": "Sota de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "entusiasmo",
+        "exploración",
+        "nuevas ideas",
+        "aprendizaje",
+        "curiosidad"
+      ],
+      "descripcion": "Joven entusiasta con nuevas ideas. Representa el inicio de un proyecto o la curiosidad por aprender.",
+      "elemento": "Fuego",
+      "ilustracion": "Un joven de pie sosteniendo un bastón con brotes, con un sombrero con pluma, mirando hacia el horizonte desértico.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una carita redonda con sombrero de pluma, junto a un bastón grueso con una hojita",
+        "simbolo_en": "a round smiling face with a feathered hat, next to one thick wand with one small leaf",
+        "frase_padres": "Sota de Bastos: pequeña curiosa, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: una carita redonda con sombrero de pluma, junto a un bastón grueso con una hojita. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: a round smiling face with a feathered hat, next to one thick wand with one small leaf. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 33,
+      "valor": "Caballero",
+      "nombre": "Caballero de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "aventura",
+        "pasión",
+        "impulso",
+        "acción",
+        "viaje"
+      ],
+      "descripcion": "Energía apasionada y aventurera. Actúa con impulso y entusiasmo, pero cuidado con la impulsividad.",
+      "elemento": "Fuego",
+      "ilustracion": "Un caballero con armadura y penacho rojo montando un caballo al galope, sosteniendo un bastón con brotes.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una cabeza de caballo sencilla, junto a un bastón grueso con una hojita",
+        "simbolo_en": "a simple horse head, next to one thick wand with one small leaf",
+        "frase_padres": "Caballero de Bastos: valiente explorador, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: una cabeza de caballo sencilla, junto a un bastón grueso con una hojita. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: a simple horse head, next to one thick wand with one small leaf. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 34,
+      "valor": "Reina",
+      "nombre": "Reina de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "confianza",
+        "independencia",
+        "liderazgo",
+        "creatividad",
+        "carisma"
+      ],
+      "descripcion": "Mujer segura de sí misma y creativa. Representa el liderazgo con carisma y la expresión personal.",
+      "elemento": "Fuego",
+      "ilustracion": "Una mujer sentada en un trono con leones, sosteniendo un bastón y un girasol, con un gato negro a sus pies.",
+      "bebe": {
+        "orden": 39,
+        "fase": "color",
+        "semana": 12,
+        "dia_inicio": 82,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una corona pequeña con un corazón, junto a un bastón grueso con una hojita",
+        "simbolo_en": "a small crown with a heart, next to one thick wand with one small leaf",
+        "frase_padres": "Reina de Bastos: cuidar con ternura, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: una corona pequeña con un corazón, junto a un bastón grueso con una hojita. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: a small crown with a heart, next to one thick wand with one small leaf. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 35,
+      "valor": "Rey",
+      "nombre": "Rey de Bastos",
+      "arcano": "Menor",
+      "palo": "Bastos",
+      "palabras_clave": [
+        "visión",
+        "liderazgo",
+        "emprendimiento",
+        "autoridad",
+        "inspiración"
+      ],
+      "descripcion": "Líder visionario y emprendedor. Representa la capacidad de inspirar y dirigir con una visión clara.",
+      "elemento": "Fuego",
+      "ilustracion": "Un rey sentado en un trono con leones y salamandras, sosteniendo un bastón con brotes, con una llama en la corona.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "rojo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una corona grande de tres picos, junto a un bastón grueso con una hojita",
+        "simbolo_en": "a large three-pointed crown, next to one thick wand with one small leaf",
+        "frase_padres": "Rey de Bastos: proteger con calma, con energía.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano rojo, una sola figura central: una corona grande de tres picos, junto a un bastón grueso con una hojita. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid red fill, a single central figure: a large three-pointed crown, next to one thick wand with one small leaf. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 36,
+      "valor": "As",
+      "nombre": "As de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "amor",
+        "sentimiento",
+        "nuevo comienzo emocional",
+        "intuición",
+        "compasión"
+      ],
+      "descripcion": "Un nuevo comienzo emocional. Amor, compasión o una nueva conexión sentimental.",
+      "elemento": "Agua",
+      "ilustracion": "Una mano que sale de una nube sosteniendo una copa de la que brotan cinco chorros de agua, con una paloma descendiendo y un lago con nenúfares.",
+      "bebe": {
+        "orden": 24,
+        "fase": "color",
+        "semana": 7,
+        "dia_inicio": 47,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una copa grande",
+        "simbolo_en": "one large cup",
+        "frase_padres": "As de Copas: el primero, un comienzo, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: una copa grande. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: one large cup. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 37,
+      "valor": "2",
+      "nombre": "Dos de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "unión",
+        "pareja",
+        "armonía",
+        "conexión",
+        "amor"
+      ],
+      "descripcion": "Unión y conexión emocional. Representa una pareja, una amistad profunda o una alianza armoniosa.",
+      "elemento": "Agua",
+      "ilustracion": "Un hombre y una mujer intercambiando copas, con un caduceo de dos serpientes y una cabeza de león alado entre ellos.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "dos copas grandes, bien separadas",
+        "simbolo_en": "two large cups, well spaced",
+        "frase_padres": "Dos de Copas: dos, siempre juntos, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: dos copas grandes, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: two large cups, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 38,
+      "valor": "3",
+      "nombre": "Tres de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "celebración",
+        "amistad",
+        "comunidad",
+        "alegría",
+        "compartir"
+      ],
+      "descripcion": "Celebración y amistad. Es momento de compartir con amigos, comunidad o seres queridos.",
+      "elemento": "Agua",
+      "ilustracion": "Tres mujeres danzando en círculo con copas en alto, con frutas y flores en el suelo y un cielo despejado.",
+      "bebe": {
+        "orden": 28,
+        "fase": "color",
+        "semana": 8,
+        "dia_inicio": 56,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "tres copas grandes, bien separadas",
+        "simbolo_en": "three large cups, well spaced",
+        "frase_padres": "Tres de Copas: tres, creciendo, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: tres copas grandes, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: three large cups, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 39,
+      "valor": "4",
+      "nombre": "Cuatro de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "apatía",
+        "contemplación",
+        "desinterés",
+        "insatisfacción",
+        "espera"
+      ],
+      "descripcion": "Apatía o insatisfacción. Estás tan concentrado en lo que falta que no ves las oportunidades presentes.",
+      "elemento": "Agua",
+      "ilustracion": "Un hombre sentado bajo un árbol con los brazos cruzados, tres copas en el suelo y una cuarta ofrecida por una mano desde una nube.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "cuatro copas grandes, bien separadas",
+        "simbolo_en": "four large cups, well spaced",
+        "frase_padres": "Cuatro de Copas: cuatro, seguros en casa, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: cuatro copas grandes, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: four large cups, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 40,
+      "valor": "5",
+      "nombre": "Cinco de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "pérdida",
+        "tristeza",
+        "duelo",
+        "arrepentimiento",
+        "esperanza"
+      ],
+      "descripcion": "Pérdida y tristeza. Hay dolor por lo perdido, pero aún quedan copas en pie; mira lo que queda.",
+      "elemento": "Agua",
+      "ilustracion": "Una figura con capa negra mirando tres copas caídas, con dos copas en pie detrás de ella y un puente sobre un río al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "cinco copas grandes, bien separadas",
+        "simbolo_en": "five large cups, well spaced",
+        "frase_padres": "Cinco de Copas: cinco, manos abiertas, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: cinco copas grandes, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: five large cups, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 41,
+      "valor": "6",
+      "nombre": "Seis de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "nostalgia",
+        "infancia",
+        "recuerdos",
+        "inocencia",
+        "regreso"
+      ],
+      "descripcion": "Nostalgia y recuerdos. Representa la infancia, el pasado o el regreso a un lugar o estado emocional familiar.",
+      "elemento": "Agua",
+      "ilustracion": "Dos niños en un jardín, uno ofreciendo una copa con flores a otro, con copas llenas de flores y una casa al fondo.",
+      "bebe": {
+        "orden": 32,
+        "fase": "color",
+        "semana": 10,
+        "dia_inicio": 66,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "seis copas grandes, bien separadas",
+        "simbolo_en": "six large cups, well spaced",
+        "frase_padres": "Seis de Copas: seis, compartimos, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: seis copas grandes, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: six large cups, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 42,
+      "valor": "7",
+      "nombre": "Siete de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "ilusión",
+        "fantasía",
+        "opciones",
+        "confusión",
+        "sueños"
+      ],
+      "descripcion": "Ilusiones y opciones. Hay muchas posibilidades, pero no todas son realistas; distingue entre sueño y realidad.",
+      "elemento": "Agua",
+      "ilustracion": "Un hombre mirando siete copas flotando en las nubes, cada una con un símbolo diferente (castillo, joyas, corona, dragón, etc.).",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "siete copas grandes, en dos filas ordenadas",
+        "simbolo_en": "seven large cups, in two neat rows",
+        "frase_padres": "Siete de Copas: siete, con calma y paciencia, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: siete copas grandes, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: seven large cups, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 43,
+      "valor": "8",
+      "nombre": "Ocho de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "partida",
+        "búsqueda",
+        "abandono",
+        "desilusión",
+        "crecimiento"
+      ],
+      "descripcion": "Partida en busca de algo más. Abandonas una situación emocional que ya no te satisface para buscar un sentido más profundo.",
+      "elemento": "Agua",
+      "ilustracion": "Una figura con capa y bastón caminando hacia las montañas, dejando atrás ocho copas apiladas, bajo una luna con rostro que eclipsa al sol.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "ocho copas grandes, en dos filas ordenadas",
+        "simbolo_en": "eight large cups, in two neat rows",
+        "frase_padres": "Ocho de Copas: ocho, en movimiento, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: ocho copas grandes, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: eight large cups, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 44,
+      "valor": "9",
+      "nombre": "Nueve de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "satisfacción",
+        "deseo cumplido",
+        "bienestar",
+        "alegría",
+        "gratitud"
+      ],
+      "descripcion": "Satisfacción y deseos cumplidos. Es una carta de bienestar emocional y gratitud.",
+      "elemento": "Agua",
+      "ilustracion": "Un hombre sentado con los brazos cruzados y expresión satisfecha, con nueve copas dispuestas en un arco detrás de él.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "nueve copas grandes, en dos filas ordenadas",
+        "simbolo_en": "nine large cups, in two neat rows",
+        "frase_padres": "Nueve de Copas: nueve, casi llegamos, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: nueve copas grandes, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: nine large cups, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 45,
+      "valor": "10",
+      "nombre": "Diez de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "felicidad familiar",
+        "armonía",
+        "plenitud emocional",
+        "hogar",
+        "amor"
+      ],
+      "descripcion": "Felicidad familiar y plenitud emocional. Representa la armonía en el hogar y las relaciones.",
+      "elemento": "Agua",
+      "ilustracion": "Una pareja con los brazos levantados hacia un arco iris con diez copas, con dos niños danzando y una casa al fondo.",
+      "bebe": {
+        "orden": 36,
+        "fase": "color",
+        "semana": 11,
+        "dia_inicio": 75,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "diez copas grandes, en dos filas ordenadas",
+        "simbolo_en": "ten large cups, in two neat rows",
+        "frase_padres": "Diez de Copas: diez, todo completo, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: diez copas grandes, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: ten large cups, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 46,
+      "valor": "Sota",
+      "nombre": "Sota de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "sensibilidad",
+        "creatividad",
+        "mensaje emocional",
+        "intuición",
+        "juventud"
+      ],
+      "descripcion": "Joven sensible y creativo. Representa un mensaje emocional, una nueva inspiración artística o una persona joven e intuitiva.",
+      "elemento": "Agua",
+      "ilustracion": "Un joven con ropa elegante sosteniendo una copa de la que sale un pez, mirando hacia el mar.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una carita redonda con sombrero de pluma, junto a una copa grande",
+        "simbolo_en": "a round smiling face with a feathered hat, next to one large cup",
+        "frase_padres": "Sota de Copas: pequeña curiosa, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: una carita redonda con sombrero de pluma, junto a una copa grande. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: a round smiling face with a feathered hat, next to one large cup. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 47,
+      "valor": "Caballero",
+      "nombre": "Caballero de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "romance",
+        "idealismo",
+        "imaginación",
+        "galanteo",
+        "ensueño"
+      ],
+      "descripcion": "Caballero romántico e idealista. Representa el galanteo, la búsqueda de un ideal amoroso o la imaginación creativa.",
+      "elemento": "Agua",
+      "ilustracion": "Un caballero con armadura montando un caballo blanco, sosteniendo una copa, con un río y colinas al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una cabeza de caballo sencilla, junto a una copa grande",
+        "simbolo_en": "a simple horse head, next to one large cup",
+        "frase_padres": "Caballero de Copas: valiente explorador, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: una cabeza de caballo sencilla, junto a una copa grande. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: a simple horse head, next to one large cup. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 48,
+      "valor": "Reina",
+      "nombre": "Reina de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "empatía",
+        "compasión",
+        "intuición",
+        "cuidado",
+        "sabiduría emocional"
+      ],
+      "descripcion": "Mujer empática y compasiva. Representa la sabiduría emocional, la intuición y el cuidado de los demás.",
+      "elemento": "Agua",
+      "ilustracion": "Una mujer sentada en un trono junto al mar, sosteniendo una copa cerrada y mirando hacia ella, con conchas y piedras a sus pies.",
+      "bebe": {
+        "orden": 40,
+        "fase": "color",
+        "semana": 12,
+        "dia_inicio": 84,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una corona pequeña con un corazón, junto a una copa grande",
+        "simbolo_en": "a small crown with a heart, next to one large cup",
+        "frase_padres": "Reina de Copas: cuidar con ternura, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: una corona pequeña con un corazón, junto a una copa grande. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: a small crown with a heart, next to one large cup. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 49,
+      "valor": "Rey",
+      "nombre": "Rey de Copas",
+      "arcano": "Menor",
+      "palo": "Copas",
+      "palabras_clave": [
+        "control emocional",
+        "sabiduría",
+        "equilibrio",
+        "compasión",
+        "autoridad serena"
+      ],
+      "descripcion": "Hombre sabio y emocionalmente equilibrado. Representa el dominio de las emociones y la capacidad de guiar con compasión.",
+      "elemento": "Agua",
+      "ilustracion": "Un rey sentado en un trono flotando sobre el mar, sosteniendo una copa y un cetro, con un pez saltando y barcos al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una corona grande de tres picos, junto a una copa grande",
+        "simbolo_en": "a large three-pointed crown, next to one large cup",
+        "frase_padres": "Rey de Copas: proteger con calma, con cariño.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo, una sola figura central: una corona grande de tres picos, junto a una copa grande. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill, a single central figure: a large three-pointed crown, next to one large cup. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 50,
+      "valor": "As",
+      "nombre": "As de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "claridad",
+        "verdad",
+        "decisión",
+        "intelecto",
+        "corte"
+      ],
+      "descripcion": "Claridad mental y verdad. Un momento de decisión firme o de comprender algo con nitidez.",
+      "elemento": "Aire",
+      "ilustracion": "Una mano que sale de una nube sosteniendo una espada erguida, con una corona de laurel y una rama de palma, y montañas al fondo.",
+      "bebe": {
+        "orden": 25,
+        "fase": "color",
+        "semana": 7,
+        "dia_inicio": 49,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una espada gruesa de punta redondeada",
+        "simbolo_en": "one thick sword with a rounded tip",
+        "frase_padres": "As de Espadas: el primero, un comienzo, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: una espada gruesa de punta redondeada. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: one thick sword with a rounded tip. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 51,
+      "valor": "2",
+      "nombre": "Dos de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "indecisión",
+        "equilibrio",
+        "bloqueo",
+        "paz mental",
+        "elección"
+      ],
+      "descripcion": "Indecisión o bloqueo mental. Estás en una encrucijada y necesitas encontrar el equilibrio para decidir.",
+      "elemento": "Aire",
+      "ilustracion": "Una mujer con los ojos vendados sosteniendo dos espadas cruzadas, sentada en un banco de piedra, con el mar y una luna creciente al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "dos espadas gruesas de punta redondeada, bien separadas",
+        "simbolo_en": "two thick swords with rounded tips, well spaced",
+        "frase_padres": "Dos de Espadas: dos, siempre juntos, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: dos espadas gruesas de punta redondeada, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: two thick swords with rounded tips, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 52,
+      "valor": "3",
+      "nombre": "Tres de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "dolor",
+        "corazón roto",
+        "tristeza",
+        "traición",
+        "duelo"
+      ],
+      "descripcion": "Dolor y tristeza. Representa un corazón roto, una traición o una verdad dolorosa.",
+      "elemento": "Aire",
+      "ilustracion": "Un corazón rojo atravesado por tres espadas, bajo nubes grises y lluvia.",
+      "bebe": {
+        "orden": 29,
+        "fase": "color",
+        "semana": 9,
+        "dia_inicio": 59,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "tres espadas gruesas de punta redondeada, bien separadas",
+        "simbolo_en": "three thick swords with rounded tips, well spaced",
+        "frase_padres": "Tres de Espadas: tres, creciendo, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: tres espadas gruesas de punta redondeada, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: three thick swords with rounded tips, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 53,
+      "valor": "4",
+      "nombre": "Cuatro de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "descanso",
+        "recuperación",
+        "pausa",
+        "meditación",
+        "retiro"
+      ],
+      "descripcion": "Descanso y recuperación. Es momento de retirarse, descansar y recuperar fuerzas mentales.",
+      "elemento": "Aire",
+      "ilustracion": "Un caballero yacente sobre una tumba, con tres espadas colgadas en la pared y una cuarta bajo la tumba, y un vitral al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "cuatro espadas gruesas de punta redondeada, bien separadas",
+        "simbolo_en": "four thick swords with rounded tips, well spaced",
+        "frase_padres": "Cuatro de Espadas: cuatro, seguros en casa, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: cuatro espadas gruesas de punta redondeada, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: four thick swords with rounded tips, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 54,
+      "valor": "5",
+      "nombre": "Cinco de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "conflicto",
+        "derrota",
+        "orgullo",
+        "victoria vacía",
+        "traición"
+      ],
+      "descripcion": "Conflicto y derrota. Una victoria que no vale la pena o una situación de conflicto donde todos pierden.",
+      "elemento": "Aire",
+      "ilustracion": "Un hombre sonriente sosteniendo tres espadas, mientras dos figuras se alejan derrotadas hacia el mar, con dos espadas en el suelo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "cinco espadas gruesas de punta redondeada, bien separadas",
+        "simbolo_en": "five thick swords with rounded tips, well spaced",
+        "frase_padres": "Cinco de Espadas: cinco, manos abiertas, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: cinco espadas gruesas de punta redondeada, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: five thick swords with rounded tips, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 55,
+      "valor": "6",
+      "nombre": "Seis de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "transición",
+        "viaje",
+        "cambio",
+        "superación",
+        "alejamiento"
+      ],
+      "descripcion": "Transición y cambio. Dejas atrás una situación difícil para ir hacia aguas más calmadas.",
+      "elemento": "Aire",
+      "ilustracion": "Una barca con un barquero, una mujer y un niño cruzando un río, con seis espadas clavadas en la barca y una orilla al fondo.",
+      "bebe": {
+        "orden": 33,
+        "fase": "color",
+        "semana": 10,
+        "dia_inicio": 68,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "seis espadas gruesas de punta redondeada, bien separadas",
+        "simbolo_en": "six thick swords with rounded tips, well spaced",
+        "frase_padres": "Seis de Espadas: seis, compartimos, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: seis espadas gruesas de punta redondeada, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: six thick swords with rounded tips, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 56,
+      "valor": "7",
+      "nombre": "Siete de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "engaño",
+        "astucia",
+        "robo",
+        "estrategia",
+        "traición"
+      ],
+      "descripcion": "Engaño o astucia. Alguien actúa con sigilo o engaño; también puede indicar una estrategia poco honesta.",
+      "elemento": "Aire",
+      "ilustracion": "Un hombre escapando sigilosamente con cinco espadas en los brazos, dejando dos espadas clavadas en el suelo, con un campamento al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "siete espadas gruesas de punta redondeada, en dos filas ordenadas",
+        "simbolo_en": "seven thick swords with rounded tips, in two neat rows",
+        "frase_padres": "Siete de Espadas: siete, con calma y paciencia, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: siete espadas gruesas de punta redondeada, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: seven thick swords with rounded tips, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 57,
+      "valor": "8",
+      "nombre": "Ocho de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "bloqueo",
+        "restricción",
+        "impotencia",
+        "miedo",
+        "autoengaño"
+      ],
+      "descripcion": "Bloqueo y restricción. Te sientes atrapado, pero las ataduras son más mentales que reales.",
+      "elemento": "Aire",
+      "ilustracion": "Una mujer con los ojos vendados y atada, rodeada por ocho espadas clavadas en el suelo, con un castillo en la colina al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "ocho espadas gruesas de punta redondeada, en dos filas ordenadas",
+        "simbolo_en": "eight thick swords with rounded tips, in two neat rows",
+        "frase_padres": "Ocho de Espadas: ocho, en movimiento, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: ocho espadas gruesas de punta redondeada, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: eight thick swords with rounded tips, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 58,
+      "valor": "9",
+      "nombre": "Nueve de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "ansiedad",
+        "pesadillas",
+        "angustia",
+        "preocupación",
+        "insomnio"
+      ],
+      "descripcion": "Ansiedad y angustia. Preocupaciones que no te dejan dormir; los miedos parecen más grandes de lo que son.",
+      "elemento": "Aire",
+      "ilustracion": "Una persona sentada en la cama con la cabeza entre las manos, con nueve espadas colgadas en la pared oscura.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "nueve espadas gruesas de punta redondeada, en dos filas ordenadas",
+        "simbolo_en": "nine thick swords with rounded tips, in two neat rows",
+        "frase_padres": "Nueve de Espadas: nueve, casi llegamos, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: nueve espadas gruesas de punta redondeada, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: nine thick swords with rounded tips, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 59,
+      "valor": "10",
+      "nombre": "Diez de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "final",
+        "derrota",
+        "agotamiento",
+        "liberación",
+        "tocar fondo"
+      ],
+      "descripcion": "Final doloroso. Una situación ha llegado a su fin; tocar fondo permite empezar a reconstruir.",
+      "elemento": "Aire",
+      "ilustracion": "Una figura yacente atravesada por diez espadas en la espalda, con un cielo oscuro y un sol naciente en el horizonte.",
+      "bebe": {
+        "orden": 37,
+        "fase": "color",
+        "semana": 11,
+        "dia_inicio": 77,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "diez espadas gruesas de punta redondeada, en dos filas ordenadas",
+        "simbolo_en": "ten thick swords with rounded tips, in two neat rows",
+        "frase_padres": "Diez de Espadas: diez, todo completo, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: diez espadas gruesas de punta redondeada, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: ten thick swords with rounded tips, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 60,
+      "valor": "Sota",
+      "nombre": "Sota de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "curiosidad",
+        "vigilancia",
+        "aprendizaje",
+        "comunicación",
+        "mente aguda"
+      ],
+      "descripcion": "Joven curioso y vigilante. Representa la búsqueda de la verdad, el aprendizaje intelectual o una comunicación directa.",
+      "elemento": "Aire",
+      "ilustracion": "Un joven de pie sosteniendo una espada en alto, con el cabello al viento, mirando hacia el horizonte con nubes.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una carita redonda con sombrero de pluma, junto a una espada gruesa de punta redondeada",
+        "simbolo_en": "a round smiling face with a feathered hat, next to one thick sword with a rounded tip",
+        "frase_padres": "Sota de Espadas: pequeña curiosa, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: una carita redonda con sombrero de pluma, junto a una espada gruesa de punta redondeada. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: a round smiling face with a feathered hat, next to one thick sword with a rounded tip. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 61,
+      "valor": "Caballero",
+      "nombre": "Caballero de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "acción",
+        "impulso",
+        "determinación",
+        "conflicto",
+        "velocidad"
+      ],
+      "descripcion": "Caballero decidido y veloz. Actúa con determinación, pero puede ser impulsivo o agresivo en el conflicto.",
+      "elemento": "Aire",
+      "ilustracion": "Un caballero con armadura montando un caballo al galope, sosteniendo una espada en alto, con árboles inclinados por el viento.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una cabeza de caballo sencilla, junto a una espada gruesa de punta redondeada",
+        "simbolo_en": "a simple horse head, next to one thick sword with a rounded tip",
+        "frase_padres": "Caballero de Espadas: valiente explorador, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: una cabeza de caballo sencilla, junto a una espada gruesa de punta redondeada. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: a simple horse head, next to one thick sword with a rounded tip. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 62,
+      "valor": "Reina",
+      "nombre": "Reina de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "inteligencia",
+        "objetividad",
+        "claridad",
+        "independencia",
+        "franqueza"
+      ],
+      "descripcion": "Mujer inteligente y objetiva. Representa la claridad mental, la franqueza y la capacidad de ver las cosas con nitidez.",
+      "elemento": "Aire",
+      "ilustracion": "Una mujer sentada en un trono con mariposas y nubes, sosteniendo una espada erguida y extendiendo la otra mano, con un pájaro al fondo.",
+      "bebe": {
+        "orden": 41,
+        "fase": "color",
+        "semana": 13,
+        "dia_inicio": 87,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una corona pequeña con un corazón, junto a una espada gruesa de punta redondeada",
+        "simbolo_en": "a small crown with a heart, next to one thick sword with a rounded tip",
+        "frase_padres": "Reina de Espadas: cuidar con ternura, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: una corona pequeña con un corazón, junto a una espada gruesa de punta redondeada. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: a small crown with a heart, next to one thick sword with a rounded tip. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 63,
+      "valor": "Rey",
+      "nombre": "Rey de Espadas",
+      "arcano": "Menor",
+      "palo": "Espadas",
+      "palabras_clave": [
+        "autoridad intelectual",
+        "lógica",
+        "verdad",
+        "justicia",
+        "decisión"
+      ],
+      "descripcion": "Hombre de autoridad intelectual. Representa la lógica, la verdad y la capacidad de tomar decisiones justas y firmes.",
+      "elemento": "Aire",
+      "ilustracion": "Un rey sentado en un trono con mariposas y nubes, sosteniendo una espada erguida, con dos pájaros volando al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una corona grande de tres picos, junto a una espada gruesa de punta redondeada",
+        "simbolo_en": "a large three-pointed crown, next to one thick sword with a rounded tip",
+        "frase_padres": "Rey de Espadas: proteger con calma, con claridad.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, solo negro y blanco, sin otros colores, una sola figura central: una corona grande de tres picos, junto a una espada gruesa de punta redondeada. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, black and white only, no other colors, a single central figure: a large three-pointed crown, next to one thick sword with a rounded tip. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 64,
+      "valor": "As",
+      "nombre": "As de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "oportunidad material",
+        "semilla",
+        "prosperidad",
+        "inicio concreto",
+        "abundancia"
+      ],
+      "descripcion": "Nueva oportunidad material. Una semilla de prosperidad, un proyecto concreto o un nuevo comienzo en lo económico.",
+      "elemento": "Tierra",
+      "ilustracion": "Una mano que sale de una nube sosteniendo una moneda de oro con una estrella, con un jardín florido y un arco al fondo.",
+      "bebe": {
+        "orden": 26,
+        "fase": "color",
+        "semana": 8,
+        "dia_inicio": 52,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una moneda grande con una estrella",
+        "simbolo_en": "one large coin with a star",
+        "frase_padres": "As de Oros: el primero, un comienzo, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: una moneda grande con una estrella. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: one large coin with a star. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 65,
+      "valor": "2",
+      "nombre": "Dos de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "equilibrio",
+        "adaptación",
+        "malabares",
+        "prioridades",
+        "flexibilidad"
+      ],
+      "descripcion": "Equilibrio y adaptación. Estás haciendo malabares con dos situaciones; necesitas mantener el equilibrio y priorizar.",
+      "elemento": "Tierra",
+      "ilustracion": "Un hombre haciendo malabares con dos monedas de oro unidas por una cinta en forma de ocho, con barcos navegando entre olas al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "dos monedas grandes con una estrella, bien separadas",
+        "simbolo_en": "two large coins each with a star, well spaced",
+        "frase_padres": "Dos de Oros: dos, siempre juntos, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: dos monedas grandes con una estrella, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: two large coins each with a star, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 66,
+      "valor": "3",
+      "nombre": "Tres de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "trabajo en equipo",
+        "colaboración",
+        "habilidad",
+        "aprendizaje",
+        "construcción"
+      ],
+      "descripcion": "Trabajo en equipo y colaboración. Tus habilidades son reconocidas; es momento de construir con otros.",
+      "elemento": "Tierra",
+      "ilustracion": "Un cantero trabajando en una catedral, con un monje y un arquitecto que le muestran los planos, y tres monedas de oro en el arco.",
+      "bebe": {
+        "orden": 30,
+        "fase": "color",
+        "semana": 9,
+        "dia_inicio": 61,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "tres monedas grandes con una estrella, bien separadas",
+        "simbolo_en": "three large coins each with a star, well spaced",
+        "frase_padres": "Tres de Oros: tres, creciendo, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: tres monedas grandes con una estrella, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: three large coins each with a star, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 67,
+      "valor": "4",
+      "nombre": "Cuatro de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "estabilidad",
+        "control",
+        "posesión",
+        "seguridad",
+        "avaricia"
+      ],
+      "descripcion": "Estabilidad y control material. Puede indicar seguridad financiera o, en exceso, apego y avaricia.",
+      "elemento": "Tierra",
+      "ilustracion": "Un hombre sentado abrazando una moneda de oro, con otra bajo sus pies y dos sobre su corona, y una ciudad al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "cuatro monedas grandes con una estrella, bien separadas",
+        "simbolo_en": "four large coins each with a star, well spaced",
+        "frase_padres": "Cuatro de Oros: cuatro, seguros en casa, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: cuatro monedas grandes con una estrella, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: four large coins each with a star, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 68,
+      "valor": "5",
+      "nombre": "Cinco de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "dificultad",
+        "pérdida material",
+        "inseguridad",
+        "escasez",
+        "exclusión"
+      ],
+      "descripcion": "Dificultad económica o sensación de escasez. Puede indicar preocupación por el dinero o sentirse excluido.",
+      "elemento": "Tierra",
+      "ilustracion": "Dos mendigos caminando descalzos por la nieve, uno con muletas, bajo un vitral con cinco monedas de oro.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "cinco monedas grandes con una estrella, bien separadas",
+        "simbolo_en": "five large coins each with a star, well spaced",
+        "frase_padres": "Cinco de Oros: cinco, manos abiertas, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: cinco monedas grandes con una estrella, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: five large coins each with a star, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 69,
+      "valor": "6",
+      "nombre": "Seis de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "generosidad",
+        "caridad",
+        "intercambio",
+        "ayuda",
+        "equilibrio material"
+      ],
+      "descripcion": "Generosidad y ayuda. Representa el intercambio justo, la caridad o la recepción de apoyo material.",
+      "elemento": "Tierra",
+      "ilustracion": "Un hombre rico dando monedas a dos mendigos arrodillados, con una balanza en la otra mano y seis monedas de oro.",
+      "bebe": {
+        "orden": 34,
+        "fase": "color",
+        "semana": 10,
+        "dia_inicio": 70,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "seis monedas grandes con una estrella, bien separadas",
+        "simbolo_en": "six large coins each with a star, well spaced",
+        "frase_padres": "Seis de Oros: seis, compartimos, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: seis monedas grandes con una estrella, bien separadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: six large coins each with a star, well spaced. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 70,
+      "valor": "7",
+      "nombre": "Siete de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "paciencia",
+        "evaluación",
+        "inversión",
+        "espera",
+        "cultivo"
+      ],
+      "descripcion": "Paciencia y evaluación. Has sembrado y ahora debes esperar; es momento de revisar tu inversión y confiar en el proceso.",
+      "elemento": "Tierra",
+      "ilustracion": "Un hombre apoyado en una azada mirando un arbusto con siete monedas de oro, con un paisaje de cultivo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "siete monedas grandes con una estrella, en dos filas ordenadas",
+        "simbolo_en": "seven large coins each with a star, in two neat rows",
+        "frase_padres": "Siete de Oros: siete, con calma y paciencia, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: siete monedas grandes con una estrella, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: seven large coins each with a star, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 71,
+      "valor": "8",
+      "nombre": "Ocho de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "trabajo",
+        "oficio",
+        "dedicación",
+        "aprendizaje",
+        "esfuerzo"
+      ],
+      "descripcion": "Trabajo y dedicación. Representa el esfuerzo constante, el aprendizaje de un oficio o la mejora de una habilidad.",
+      "elemento": "Tierra",
+      "ilustracion": "Un artesano trabajando en una moneda de oro sobre un banco, con las demás monedas ya terminadas expuestas a su alrededor y una ciudad al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "ocho monedas grandes con una estrella, en dos filas ordenadas",
+        "simbolo_en": "eight large coins each with a star, in two neat rows",
+        "frase_padres": "Ocho de Oros: ocho, en movimiento, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: ocho monedas grandes con una estrella, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: eight large coins each with a star, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 72,
+      "valor": "9",
+      "nombre": "Nueve de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "independencia",
+        "logro material",
+        "autosuficiencia",
+        "disfrute",
+        "seguridad"
+      ],
+      "descripcion": "Independencia y logro material. Disfrutas de los frutos de tu esfuerzo y de una situación de autosuficiencia.",
+      "elemento": "Tierra",
+      "ilustracion": "Una mujer con un vestido elegante de pie en un jardín, con un halcón en la mano, rodeada de nueve monedas de oro y vides.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "nueve monedas grandes con una estrella, en dos filas ordenadas",
+        "simbolo_en": "nine large coins each with a star, in two neat rows",
+        "frase_padres": "Nueve de Oros: nueve, casi llegamos, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: nueve monedas grandes con una estrella, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: nine large coins each with a star, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 73,
+      "valor": "10",
+      "nombre": "Diez de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "riqueza",
+        "herencia",
+        "estabilidad familiar",
+        "éxito material",
+        "legado"
+      ],
+      "descripcion": "Riqueza y estabilidad familiar. Representa el éxito material, la herencia o la consolidación de un patrimonio.",
+      "elemento": "Tierra",
+      "ilustracion": "Una familia (anciano, pareja y niño) bajo un arco, con diez monedas de oro dispuestas como un árbol genealógico, y perros y un castillo al fondo.",
+      "bebe": {
+        "orden": 38,
+        "fase": "color",
+        "semana": 12,
+        "dia_inicio": 80,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "diez monedas grandes con una estrella, en dos filas ordenadas",
+        "simbolo_en": "ten large coins each with a star, in two neat rows",
+        "frase_padres": "Diez de Oros: diez, todo completo, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: diez monedas grandes con una estrella, en dos filas ordenadas. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: ten large coins each with a star, in two neat rows. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 74,
+      "valor": "Sota",
+      "nombre": "Sota de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "estudio",
+        "aplicación",
+        "nuevo proyecto",
+        "materialización",
+        "aprendiz"
+      ],
+      "descripcion": "Joven aplicado en el estudio o el trabajo. Representa el inicio de un proyecto concreto o el aprendizaje de una habilidad práctica.",
+      "elemento": "Tierra",
+      "ilustracion": "Un joven de pie sosteniendo una moneda de oro con ambas manos, mirándola con atención, con un campo y montañas al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una carita redonda con sombrero de pluma, junto a una moneda grande con una estrella",
+        "simbolo_en": "a round smiling face with a feathered hat, next to one large coin with a star",
+        "frase_padres": "Sota de Oros: pequeña curiosa, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: una carita redonda con sombrero de pluma, junto a una moneda grande con una estrella. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: a round smiling face with a feathered hat, next to one large coin with a star. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 75,
+      "valor": "Caballero",
+      "nombre": "Caballero de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "paciencia",
+        "método",
+        "constancia",
+        "trabajo",
+        "fiabilidad"
+      ],
+      "descripcion": "Caballero paciente y metódico. Actúa con constancia y fiabilidad, aunque a veces puede ser demasiado lento o rutinario.",
+      "elemento": "Tierra",
+      "ilustracion": "Un caballero con armadura montando un caballo negro parado, sosteniendo una moneda de oro, con un campo arado al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una cabeza de caballo sencilla, junto a una moneda grande con una estrella",
+        "simbolo_en": "a simple horse head, next to one large coin with a star",
+        "frase_padres": "Caballero de Oros: valiente explorador, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: una cabeza de caballo sencilla, junto a una moneda grande con una estrella. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: a simple horse head, next to one large coin with a star. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 76,
+      "valor": "Reina",
+      "nombre": "Reina de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "practicidad",
+        "seguridad",
+        "cuidado material",
+        "independencia",
+        "abundancia"
+      ],
+      "descripcion": "Mujer práctica y segura. Representa la capacidad de cuidar y administrar los recursos materiales con sabiduría.",
+      "elemento": "Tierra",
+      "ilustracion": "Una mujer sentada en un trono con cabras y rosas, sosteniendo una moneda de oro en el regazo, con un jardín y un conejo a sus pies.",
+      "bebe": {
+        "orden": 42,
+        "fase": "color",
+        "semana": 13,
+        "dia_inicio": 89,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una corona pequeña con un corazón, junto a una moneda grande con una estrella",
+        "simbolo_en": "a small crown with a heart, next to one large coin with a star",
+        "frase_padres": "Reina de Oros: cuidar con ternura, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: una corona pequeña con un corazón, junto a una moneda grande con una estrella. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: a small crown with a heart, next to one large coin with a star. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    },
+    {
+      "id": 77,
+      "valor": "Rey",
+      "nombre": "Rey de Oros",
+      "arcano": "Menor",
+      "palo": "Oros",
+      "palabras_clave": [
+        "éxito material",
+        "autoridad",
+        "estabilidad",
+        "riqueza",
+        "emprendimiento"
+      ],
+      "descripcion": "Hombre de éxito material y autoridad. Representa la estabilidad financiera, el emprendimiento sólido y la capacidad de gestionar recursos.",
+      "elemento": "Tierra",
+      "ilustracion": "Un rey sentado en un trono con cabezas de toro, sosteniendo una moneda de oro y un cetro, con un castillo y viñedos al fondo.",
+      "bebe": {
+        "orden": null,
+        "fase": "color_extra",
+        "semana": null,
+        "dia_inicio": null,
+        "colores": [
+          "amarillo",
+          "negro",
+          "blanco"
+        ],
+        "simbolo": "una corona grande de tres picos, junto a una moneda grande con una estrella",
+        "simbolo_en": "a large three-pointed crown, next to one large coin with a star",
+        "frase_padres": "Rey de Oros: proteger con calma, con abundancia.",
+        "prompt_es": "Tarjeta cuadrada para bebé, fondo blanco puro, trazo negro grueso y uniforme, relleno plano amarillo con la estrella negra, una sola figura central: una corona grande de tres picos, junto a una moneda grande con una estrella. Estilo minimalista de alto contraste, formas geométricas simples, sin texto, sin números, sin sombras, sin degradados, sin detalles pequeños. La figura ocupa el 70 % de la tarjeta, centrada, con amplio espacio blanco alrededor.",
+        "prompt_en": "Square card for a baby, pure white background, thick uniform black outline, flat solid yellow fill with a black star, a single central figure: a large three-pointed crown, next to one large coin with a star. Minimalist high-contrast style, simple geometric shapes, no text, no numbers, no shadows, no gradients, no small details. The figure fills 70% of the card, centered, with generous white space around it."
+      }
+    }
+  ]
+}
