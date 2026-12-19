@@ -939,19 +939,19 @@
         "inferior": "LA ESTRELLA"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/03_17_la-estrella_v1.png",
+        "archivo_final": "finales/03_17_la-estrella_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1040x1577",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de La Estrella con la variante de cara sonriente en la estrella; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "El original es una captura de pantalla recortada a la carta (no el archivo del generador); conviene sustituirlo por el original si está disponible. Franjas de distinto alto (superior más baja) pese a pedir 'exactly the same height'."
       },
       "bebe": {
         "orden": 3,
@@ -962,11 +962,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "una estrella grande de ocho puntas, negra y sólida, rodeada de siete puntos negros redondos y gruesos dispuestos en arco",
-        "simbolo_en": "a large solid black eight-pointed star, surrounded by seven thick solid black round dots arranged in an arc",
+        "simbolo": "una estrella grande de ocho puntas, negra y sólida, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), rodeada de siete puntos negros redondos y gruesos dispuestos en arco",
+        "simbolo_en": "a large solid black eight-pointed star with a very simple smiling face (two white dot eyes, one curved white smile), surrounded by seven thick solid black round dots arranged in an arc",
         "frase_padres": "La Estrella: eres nuestra luz.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una estrella grande de ocho puntas, negra y sólida, rodeada de siete puntos negros redondos y gruesos dispuestos en arco. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large solid black eight-pointed star, surrounded by seven thick solid black round dots arranged in an arc. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una estrella grande de ocho puntas, negra y sólida, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), rodeada de siete puntos negros redondos y gruesos dispuestos en arco. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large solid black eight-pointed star with a very simple smiling face (two white dot eyes, one curved white smile), surrounded by seven thick solid black round dots arranged in an arc. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
