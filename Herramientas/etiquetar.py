@@ -1,11 +1,14 @@
 """Añade número romano (arriba) y nombre (abajo) a una carta generada sin texto.
 Uso: python etiquetar.py entrada.png "XVIII" "LA LUNA" salida.png
-Detecta las dos líneas horizontales gruesas que separan las franjas y centra el texto en cada una."""
+Detecta las dos líneas horizontales gruesas que separan las franjas y centra el texto en cada una.
+Tamaño estándar para todo el mazo; si el nombre no cabe en una línea, lo parte en dos."""
 import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 FUENTE = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+ANCHO_MAX = 0.80   # fracción del ancho de la carta que puede ocupar el texto
+
 
 def lineas_divisorias(img):
     a = np.array(img.convert("L")); h, w = a.shape
@@ -16,39 +19,55 @@ def lineas_divisorias(img):
         if oscuro[y] and ini is None: ini = y
         if not oscuro[y] and ini is not None: grupos.append((ini, y - 1)); ini = None
     if ini is not None: grupos.append((ini, h - 1))
-    return grupos, h
+    return grupos
+
 
 def etiquetar(entrada, superior, inferior, salida):
     im = Image.open(entrada).convert("RGB"); W, H = im.size
-    grupos, _ = lineas_divisorias(im)
-    # marco superior = primer grupo, línea 1 = segundo; línea 2 = penúltimo, marco inferior = último
-    marco_sup, linea_sup, linea_inf, marco_inf = grupos[0], grupos[1], grupos[-2], grupos[-1]
-    banda_sup = (marco_sup[1] + 1, linea_sup[0] - 1)
-    banda_inf = (linea_inf[1] + 1, marco_inf[0] - 1)
+    g = lineas_divisorias(im)
+    banda_sup = (g[0][1] + 1, g[1][0] - 1)      # entre el marco superior y la primera línea
+    banda_inf = (g[-2][1] + 1, g[-1][0] - 1)    # entre la segunda línea y el marco inferior
     d = ImageDraw.Draw(im)
-    def centrar(texto, banda, relleno):
-        alto = min(banda_sup[1] - banda_sup[0], banda_inf[1] - banda_inf[0])
-        tam = int(alto * relleno)
-        f = ImageFont.truetype(FUENTE, tam)
-        sp = max(4, tam // 8)
+    alto = min(banda_sup[1] - banda_sup[0], banda_inf[1] - banda_inf[0])
+    tam = int(alto * 0.55)                       # tamaño estándar del mazo
+
+    def medir(texto, t):
+        f = ImageFont.truetype(FUENTE, t); sp = max(4, t // 8)
         anchos = [d.textlength(c, font=f) for c in texto]
-        total = sum(anchos) + sp * (len(texto) - 1)
-        # reducir si no cabe a lo ancho
-        while total > W * 0.8 and tam > 20:
-            tam -= 4; f = ImageFont.truetype(FUENTE, tam); sp = max(4, tam // 8)
-            anchos = [d.textlength(c, font=f) for c in texto]; total = sum(anchos) + sp * (len(texto) - 1)
+        return f, sp, anchos, sum(anchos) + sp * (len(texto) - 1)
+
+    def dibujar(texto, t, cy):
+        f, sp, anchos, total = medir(texto, t)
         x = (W - total) / 2
-        # centrar verticalmente por la caja real de las letras
         caja = d.textbbox((0, 0), texto, font=f)
-        y = (banda[0] + banda[1]) / 2 - (caja[1] + caja[3]) / 2
+        y = cy - (caja[1] + caja[3]) / 2
         for c, w in zip(texto, anchos):
             d.text((x, y), c, font=f, fill=(0, 0, 0)); x += w + sp
-    # mismo tamaño en ambas franjas: el de la más baja
-    relleno = 0.55
-    centrar(superior, banda_sup, relleno)
-    centrar(inferior, banda_inf, relleno)
+
+    def partir(texto):
+        palabras = texto.split()
+        mejor = None
+        for i in range(1, len(palabras)):
+            a, b = " ".join(palabras[:i]), " ".join(palabras[i:])
+            ancho = max(medir(a, tam)[3], medir(b, tam)[3])
+            if mejor is None or ancho < mejor[0]: mejor = (ancho, a, b)
+        return mejor[1], mejor[2]
+
+    # superior: una línea al tamaño estándar
+    dibujar(superior, tam, (banda_sup[0] + banda_sup[1]) / 2)
+    cy = (banda_inf[0] + banda_inf[1]) / 2
+    if medir(inferior, tam)[3] <= W * ANCHO_MAX:
+        dibujar(inferior, tam, cy)
+    else:
+        a, b = partir(inferior)
+        t2 = tam
+        while t2 > 20 and (max(medir(a, t2)[3], medir(b, t2)[3]) > W * ANCHO_MAX or 2.3 * t2 > (banda_inf[1] - banda_inf[0]) * 0.9):
+            t2 -= 2
+        sep = t2 * 0.62
+        dibujar(a, t2, cy - sep); dibujar(b, t2, cy + sep)
     im.save(salida)
     return banda_sup, banda_inf, (W, H)
+
 
 if __name__ == "__main__":
     print(etiquetar(*sys.argv[1:5]))
