@@ -72,19 +72,19 @@
         "inferior": "EL LOCO"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/06_00_el-loco_v1.png",
+        "archivo_final": "finales/06_00_el-loco_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de El Loco: personaje redondo con cara y piernas, dando un paso sobre una repisa; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Original recuperado del PDF exportado desde Canva. Se representa sin el sol ni el perro de la carta clásica para no repetir El Sol. La repisa es una barra horizontal sin borde marcado."
       },
       "bebe": {
         "orden": 6,
@@ -95,11 +95,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "una figura redonda y pequeña dando un paso, con un sol grande detrás",
-        "simbolo_en": "a small round figure taking one step, with a large sun behind it",
+        "simbolo": "un personaje redondo, pequeño y negro sólido, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca) y dos piernas cortas y gruesas, dando un paso hacia adelante a la derecha, de pie sobre una repisa negra horizontal y gruesa",
+        "simbolo_en": "a small solid black round character with a very simple smiling face (two white dot eyes, one curved white smile) and two short thick legs, taking one step forward to the right, standing on a thick black horizontal ledge",
         "frase_padres": "El Loco: cada día, un paso nuevo.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una figura redonda y pequeña dando un paso, con un sol grande detrás. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a small round figure taking one step, with a large sun behind it. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un personaje redondo, pequeño y negro sólido, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca) y dos piernas cortas y gruesas, dando un paso hacia adelante a la derecha, de pie sobre una repisa negra horizontal y gruesa. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a small solid black round character with a very simple smiling face (two white dot eyes, one curved white smile) and two short thick legs, taking one step forward to the right, standing on a thick black horizontal ledge. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -123,19 +123,19 @@
         "inferior": "EL MAGO"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/07_01_el-mago_v3.png",
+        "archivo_final": "finales/07_01_el-mago_v3.png",
+        "generador": "Mixto: estrella, marco y franjas del generador (v2); mano dibujada con código (herramientas/dibujar_mano_mago.py)",
+        "modelo": "No verificado (estrella); no aplica (mano)",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v3",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de El Mago (v1 y v2 con el generador); en la v3 la mano se sustituyó por una dibujada con código y la estrella se conservó de la v2.",
+        "notas": "v1 (generador, declarado OpenAI ImageGen, id 9ca64955-b113-42a4-b07f-c0c6845cd513): mano orgánica, poco legible. v2 (generador, sin metadatos): mano de 4 dedos pero con ranuras finas. v3: mano geométrica (4 dedos iguales y pulgar) dibujada con código bajo la estrella de la v2. La estrella es de 5 puntas para no confundirla con La Estrella (8)."
       },
       "bebe": {
         "orden": 7,
@@ -146,11 +146,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "una mano abierta con una estrella grande encima",
-        "simbolo_en": "an open hand with a large star above it",
+        "simbolo": "una mano abierta grande, negra y sólida, con la palma hacia arriba y forma muy simple tipo manopla, y flotando sobre la palma una estrella de cinco puntas, negra y sólida, con las puntas redondeadas y una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca)",
+        "simbolo_en": "one large solid black open hand, palm up, in a very simple mitten-like shape, with a solid black five-pointed star with rounded tips floating above the palm, the star has a very simple smiling face (two white dot eyes, one curved white smile)",
         "frase_padres": "El Mago: tienes todo lo que necesitas.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una mano abierta con una estrella grande encima. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: an open hand with a large star above it. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una mano abierta grande, negra y sólida, con la palma hacia arriba y forma muy simple tipo manopla, y flotando sobre la palma una estrella de cinco puntas, negra y sólida, con las puntas redondeadas y una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca). Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: one large solid black open hand, palm up, in a very simple mitten-like shape, with a solid black five-pointed star with rounded tips floating above the palm, the star has a very simple smiling face (two white dot eyes, one curved white smile). Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -174,19 +174,19 @@
         "inferior": "LA SACERDOTISA"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/08_02_la-sacerdotisa_v2.png",
+        "archivo_final": "finales/08_02_la-sacerdotisa_v2.png",
+        "generador": "Dibujo con código (Python/Pillow), herramientas/dibujar_sacerdotisa.py",
+        "modelo": "No aplica (no es una imagen de IA)",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v2",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "No aplica: dibujada con código sobre el marco y las franjas estándar del mazo (las de El Mundo); columnas de 130 px (una negra, otra blanca con contorno de 36 px) y luna creciente en cuna con puntas redondeadas.",
+        "notas": "v1 (generador, sin metadatos): columnas anchas casi pegadas al marco, puntas de la luna afiladas y franjas distintas al resto del mazo; se conserva el original en originales/. La v2 usa el marco estándar, figura al 71 % del ancho y simetría exacta."
       },
       "bebe": {
         "orden": 8,
@@ -197,11 +197,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "una luna creciente grande entre dos columnas gruesas, una negra y una blanca",
-        "simbolo_en": "a large crescent moon between two thick columns, one black and one white",
+        "simbolo": "dos columnas altas y gruesas, una a la izquierda (negra sólida) y otra a la derecha (blanca con contorno negro grueso), y entre ellas una luna creciente grande, negra y sólida, con las puntas hacia arriba como una cuna",
+        "simbolo_en": "two tall thick pillars, the left one solid black and the right one white with a thick black outline, and between them one large solid black crescent moon with its horns pointing upward like a cradle",
         "frase_padres": "La Sacerdotisa: escuchamos en silencio, contigo.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una luna creciente grande entre dos columnas gruesas, una negra y una blanca. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large crescent moon between two thick columns, one black and one white. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: dos columnas altas y gruesas, una a la izquierda (negra sólida) y otra a la derecha (blanca con contorno negro grueso), y entre ellas una luna creciente grande, negra y sólida, con las puntas hacia arriba como una cuna. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: two tall thick pillars, the left one solid black and the right one white with a thick black outline, and between them one large solid black crescent moon with its horns pointing upward like a cradle. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -225,19 +225,19 @@
         "inferior": "LA EMPERATRIZ"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/09_03_la-emperatriz_v1.png",
+        "archivo_final": "finales/09_03_la-emperatriz_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de La Emperatriz: corazón con cara y corona de tres puntas redondeadas encima, sin aro; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Aprobada sin cambios a la primera. Figura al 74 % del ancho y centrada (centro en x = 511.5 de 1024). Marco con franjas 108/174 px, similar a El Mago."
       },
       "bebe": {
         "orden": 9,
@@ -248,11 +248,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "un corazón grande con una corona sencilla",
-        "simbolo_en": "a large heart with a simple crown",
+        "simbolo": "un corazón grande, negro y sólido, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), y una corona simple, negra y sólida, con tres puntas redondeadas apoyada sobre el corazón y separada de él por un pequeño hueco blanco, sin aro alrededor",
+        "simbolo_en": "one large solid black heart with a very simple smiling face (two white dot eyes, one curved white smile), and a simple solid black crown with three rounded points sitting on top of the heart, separated from it by a thin white gap, no ring around it",
         "frase_padres": "La Emperatriz: el cuidado y el amor que te rodean.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un corazón grande con una corona sencilla. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large heart with a simple crown. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un corazón grande, negro y sólido, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), y una corona simple, negra y sólida, con tres puntas redondeadas apoyada sobre el corazón y separada de él por un pequeño hueco blanco, sin aro alrededor. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: one large solid black heart with a very simple smiling face (two white dot eyes, one curved white smile), and a simple solid black crown with three rounded points sitting on top of the heart, separated from it by a thin white gap, no ring around it. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -276,19 +276,19 @@
         "inferior": "EL EMPERADOR"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/10_04_el-emperador_v1.png",
+        "archivo_final": "finales/10_04_el-emperador_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de El Emperador: cuadrado redondeado sólido con cara y corona hueca (solo contorno) encima; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Aprobada a la primera. La figura ocupa solo el 64 % del ancho (el objetivo era 75 %) y el contorno de la corona mide unos 29 px, más fino que otros trazos del mazo (anillo de El Mundo, 58 px). Si se quiere más presencia, se puede engrosar el contorno de la corona y agrandar la figura."
       },
       "bebe": {
         "orden": 10,
@@ -299,11 +299,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "un cuadrado grueso con una corona simple encima",
-        "simbolo_en": "a thick square with a simple crown on top",
+        "simbolo": "un cuadrado grande de esquinas redondeadas, negro y sólido, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), y sobre él una corona simple de tres puntas redondeadas dibujada solo con un contorno negro grueso y el interior blanco, separada del cuadrado por un pequeño hueco blanco",
+        "simbolo_en": "one large solid black rounded square with a very simple smiling face (two white dot eyes, one curved white smile), and sitting on top of it a simple crown with three rounded points drawn as a thick black outline with a white inside (not filled), separated from the square by a thin white gap",
         "frase_padres": "El Emperador: aquí estás segura.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un cuadrado grueso con una corona simple encima. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a thick square with a simple crown on top. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un cuadrado grande de esquinas redondeadas, negro y sólido, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), y sobre él una corona simple de tres puntas redondeadas dibujada solo con un contorno negro grueso y el interior blanco, separada del cuadrado por un pequeño hueco blanco. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: one large solid black rounded square with a very simple smiling face (two white dot eyes, one curved white smile), and sitting on top of it a simple crown with three rounded points drawn as a thick black outline with a white inside (not filled), separated from the square by a thin white gap. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -327,19 +327,19 @@
         "inferior": "EL HIEROFANTE"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/11_05_el-hierofante_v1.png",
+        "archivo_final": "finales/11_05_el-hierofante_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1000x1500",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de El Hierofante: llave vertical con argolla con cara, vástago grueso y dos dientes cuadrados; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Aprobada a la primera y sin rehacer. Es la figura más estrecha del mazo (36 % del ancho, 93 % del alto del área central). Resolución 1000x1500 en lugar de 1024x1536; no afecta a la impresión. La cara es algo pequeña respecto a la argolla."
       },
       "bebe": {
         "orden": 11,
@@ -350,11 +350,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "una llave grande",
-        "simbolo_en": "a large key",
+        "simbolo": "una llave grande, negra y sólida, en posición vertical: arriba una argolla redonda grande con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), debajo un vástago recto y grueso con los extremos redondeados y dos dientes cortos, gruesos y cuadrados de esquinas redondeadas que salen hacia la derecha",
+        "simbolo_en": "one large solid black key standing upright: at the top a large round bow with a very simple smiling face (two white dot eyes, one curved white smile), below it a thick straight shaft with rounded ends and two short thick square teeth with rounded corners sticking out to the right",
         "frase_padres": "El Hierofante: aprenderás mucho, paso a paso.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una llave grande. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large key. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una llave grande, negra y sólida, en posición vertical: arriba una argolla redonda grande con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), debajo un vástago recto y grueso con los extremos redondeados y dos dientes cortos, gruesos y cuadrados de esquinas redondeadas que salen hacia la derecha. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: one large solid black key standing upright: at the top a large round bow with a very simple smiling face (two white dot eyes, one curved white smile), below it a thick straight shaft with rounded ends and two short thick square teeth with rounded corners sticking out to the right. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -378,19 +378,19 @@
         "inferior": "LOS ENAMORADOS"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/12_06_los-enamorados_v1.png",
+        "archivo_final": "finales/12_06_los-enamorados_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de Los Enamorados: corazón sólido sin cara arriba y dos círculos con cara debajo (uno sólido y otro con contorno); etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Aprobada a la primera. La figura ocupa el 85 % del ancho (más que el 75 % pedido) y los círculos quedan a unos 38 px del marco; centrada en x (513.5 de 1024). Los dos círculos se tocan en un punto, como una pareja. El contorno del círculo derecho (unos 28 px) es más fino que otros trazos del mazo."
       },
       "bebe": {
         "orden": 12,
@@ -401,11 +401,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "dos círculos grandes unidos por un corazón",
-        "simbolo_en": "two large circles joined by a heart",
+        "simbolo": "un corazón mediano negro sólido (sin cara) centrado arriba y debajo dos círculos grandes uno al lado del otro, casi tocándose, cada uno con una cara muy simple y sonriente: el izquierdo negro sólido con la cara blanca y el derecho blanco con contorno negro grueso y la cara negra",
+        "simbolo_en": "one medium solid black heart (no face) centered at the top and below it two large circles side by side, almost touching, each with a very simple smiling face: the left one solid black with a white face and the right one white with a thick black outline and a black face",
         "frase_padres": "Los Enamorados: naciste del amor.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: dos círculos grandes unidos por un corazón. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: two large circles joined by a heart. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un corazón mediano negro sólido (sin cara) centrado arriba y debajo dos círculos grandes uno al lado del otro, casi tocándose, cada uno con una cara muy simple y sonriente: el izquierdo negro sólido con la cara blanca y el derecho blanco con contorno negro grueso y la cara negra. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: one medium solid black heart (no face) centered at the top and below it two large circles side by side, almost touching, each with a very simple smiling face: the left one solid black with a white face and the right one white with a thick black outline and a black face. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -429,19 +429,19 @@
         "inferior": "EL CARRO"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/13_07_el-carro_v1.png",
+        "archivo_final": "finales/13_07_el-carro_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de El Carro: caja redondeada con cara y dos ruedas en aro con punto central, sin rayos; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Se generaron dos propuestas y se eligió la sencilla (v1): figura al 80 % del ancho y fiel al prompt. La alternativa (toldo con ventanas y bandera ondeante, figura al 95 % del alto) está en descartadas/: pretendía expresar mejor el significado del arcano (voluntad, dirección, avance), pero añade detalle fino (ventanas, punta de la bandera) y rompe el 'sin toldo' del prompt. El significado se transmite con la frase para leer en voz alta."
       },
       "bebe": {
         "orden": 13,
@@ -452,11 +452,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "un carrito de dos ruedas grandes",
-        "simbolo_en": "a small cart with two large wheels",
+        "simbolo": "un carrito de juguete muy simple visto de lado: la caja es un rectángulo grande de esquinas redondeadas, negro y sólido, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), y debajo dos ruedas grandes e idénticas, cada una un círculo con contorno negro grueso, interior blanco y un punto negro sólido en el centro, sin rayos, solapadas con las esquinas inferiores de la caja y separadas de ella por un pequeño hueco blanco",
+        "simbolo_en": "a very simple toy cart seen from the side: the body is one large solid black rounded rectangle with a very simple smiling face (two white dot eyes, one curved white smile), and under it two large identical wheels, each a perfect circle with a thick black outline, white inside and a solid black round dot in the center, no spokes, overlapping the lower corners of the body and separated from it by a thin white gap",
         "frase_padres": "El Carro: avanzamos juntos.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un carrito de dos ruedas grandes. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a small cart with two large wheels. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un carrito de juguete muy simple visto de lado: la caja es un rectángulo grande de esquinas redondeadas, negro y sólido, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca), y debajo dos ruedas grandes e idénticas, cada una un círculo con contorno negro grueso, interior blanco y un punto negro sólido en el centro, sin rayos, solapadas con las esquinas inferiores de la caja y separadas de ella por un pequeño hueco blanco. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a very simple toy cart seen from the side: the body is one large solid black rounded rectangle with a very simple smiling face (two white dot eyes, one curved white smile), and under it two large identical wheels, each a perfect circle with a thick black outline, white inside and a solid black round dot in the center, no spokes, overlapping the lower corners of the body and separated from it by a thin white gap. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -480,19 +480,19 @@
         "inferior": "LA FUERZA"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/14_08_la-fuerza_v1.png",
+        "archivo_final": "finales/14_08_la-fuerza_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1000x1500",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de La Fuerza: cara de león sólida con orejas, nariz y sonrisa, rodeada de una melena de festones con contorno grueso; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Aprobada a la primera. Figura al 82 % del ancho y del alto, contorno de la melena de unos 38 px. La cara con orejas redondas y nariz triangular recuerda a un osito; lo que la hace león es la melena. Resolución 1000x1500."
       },
       "bebe": {
         "orden": 14,
@@ -503,11 +503,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "una cara de león sonriente de líneas simples",
-        "simbolo_en": "a smiling lion face with simple lines",
+        "simbolo": "una cara de león muy simple y amistosa, de frente: un círculo grande negro sólido con dos orejas pequeñas redondas, dos puntos blancos como ojos, una pequeña nariz blanca en triángulo redondeado y una sonrisa curva blanca, rodeado de una melena de contorno negro grueso formada por 10 festones redondeados como pétalos, blanca por dentro",
+        "simbolo_en": "a very simple friendly lion face, front view: a large solid black circle with two small round ears, two white dot eyes, a small white rounded triangle nose and one curved white smile, surrounded by a mane drawn as a thick black outline of 10 large rounded petal-like scallops, white inside",
         "frase_padres": "La Fuerza: tu fuerza es suave y valiente.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una cara de león sonriente de líneas simples. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a smiling lion face with simple lines. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una cara de león muy simple y amistosa, de frente: un círculo grande negro sólido con dos orejas pequeñas redondas, dos puntos blancos como ojos, una pequeña nariz blanca en triángulo redondeado y una sonrisa curva blanca, rodeado de una melena de contorno negro grueso formada por 10 festones redondeados como pétalos, blanca por dentro. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a very simple friendly lion face, front view: a large solid black circle with two small round ears, two white dot eyes, a small white rounded triangle nose and one curved white smile, surrounded by a mane drawn as a thick black outline of 10 large rounded petal-like scallops, white inside. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -531,19 +531,19 @@
         "inferior": "EL ERMITAÑO"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/15_09_el-ermitano_v1.png",
+        "archivo_final": "finales/15_09_el-ermitano_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1000x1500",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-24",
+        "prompt_usado": "Prompt de El Ermitaño: linterna con asa, tapa, cuerpo con ventana y base, y una llama con cara dentro; se descartó el círculo de luz para no confundirla con El Mundo y La Rueda; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Aprobada con reservas. Figura al 52 % del ancho y 95 % del alto. Contraste excelente, pero la llama en forma de gota se parece a una gota de agua o de aceite y el asa cerrada con la tapa hace que la linterna recuerde un frasco. La cara es pequeña respecto a la ventana. Resolución 1000x1500."
       },
       "bebe": {
         "orden": 15,
@@ -554,11 +554,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "una linterna grande con un círculo de luz alrededor",
-        "simbolo_en": "a large lantern with a circle of light around it",
+        "simbolo": "una linterna grande y simple, en vertical: asa arqueada negra gruesa arriba, tapa redondeada negra sólida, cuerpo de rectángulo redondeado negro sólido con una ventana blanca grande y redondeada, y base redondeada negra sólida; dentro de la ventana una llama negra sólida en forma de gota redondeada con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca)",
+        "simbolo_en": "one large simple lantern, upright: a thick black arched handle on top, a solid black rounded cap, a solid black rounded rectangle body with one large white rounded window and a solid black rounded base; inside the window one solid black flame (a rounded teardrop) with a very simple smiling face (two white dot eyes, one curved white smile)",
         "frase_padres": "El Ermitaño: una lucecita que te acompaña.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una linterna grande con un círculo de luz alrededor. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large lantern with a circle of light around it. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una linterna grande y simple, en vertical: asa arqueada negra gruesa arriba, tapa redondeada negra sólida, cuerpo de rectángulo redondeado negro sólido con una ventana blanca grande y redondeada, y base redondeada negra sólida; dentro de la ventana una llama negra sólida en forma de gota redondeada con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca). Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: one large simple lantern, upright: a thick black arched handle on top, a solid black rounded cap, a solid black rounded rectangle body with one large white rounded window and a solid black rounded base; inside the window one solid black flame (a rounded teardrop) with a very simple smiling face (two white dot eyes, one curved white smile). Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -582,19 +582,19 @@
         "inferior": "LA RUEDA DE LA FORTUNA"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/05_10_la-rueda-de-la-fortuna_v3.png",
+        "archivo_final": "finales/05_10_la-rueda-de-la-fortuna_v3.png",
+        "generador": "Dibujo con código (Python/Pillow), herramientas/dibujar_rueda.py",
+        "modelo": "No aplica (no es una imagen de IA)",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v3",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "No aplica: dibujada con código sobre el marco y las franjas de El Mundo; 6 rayos, anillo perfectamente circular y buje grande con cara.",
+        "notas": "v1 (generador, 8 rayos, anillo irregular) y v2 (generador, 6 rayos, marco recortado en los bordes) descartadas; v2 está en descartadas/. La v3 se dibujó con código para tener círculos exactos y el mismo marco que el resto del mazo. Etiqueta en dos líneas (LA RUEDA DE / LA FORTUNA)."
       },
       "bebe": {
         "orden": 5,
@@ -605,11 +605,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "una rueda grande con 8 rayos gruesos",
-        "simbolo_en": "a large wheel with 8 thick spokes",
+        "simbolo": "una rueda negra grande: un anillo circular grueso perfectamente redondo con 6 rayos negros sólidos (uno arriba, uno abajo y cuatro en diagonal) y un buje central redondo, negro y grande, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca)",
+        "simbolo_en": "a large thick black wheel: a perfectly round thick ring with 6 solid black spokes (one up, one down and four diagonal) and a large solid black round hub in the center with a very simple smiling face (two white dot eyes, one curved white smile)",
         "frase_padres": "La Rueda de la Fortuna: todo gira, y siempre estamos contigo.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una rueda grande con 8 rayos gruesos. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large wheel with 8 thick spokes. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: una rueda negra grande: un anillo circular grueso perfectamente redondo con 6 rayos negros sólidos (uno arriba, uno abajo y cuatro en diagonal) y un buje central redondo, negro y grande, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca). Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large thick black wheel: a perfectly round thick ring with 6 solid black spokes (one up, one down and four diagonal) and a large solid black round hub in the center with a very simple smiling face (two white dot eyes, one curved white smile). Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {
@@ -946,12 +946,12 @@
         "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": "1040x1577",
+        "resolucion": "1024x1536",
         "formato": "PNG",
         "version": "v1",
         "fecha_generacion": "2026-12-18",
         "prompt_usado": "Prompt de La Estrella con la variante de cara sonriente en la estrella; etiqueta añadida después con herramientas/etiquetar.py.",
-        "notas": "El original es una captura de pantalla recortada a la carta (no el archivo del generador); conviene sustituirlo por el original si está disponible. Franjas de distinto alto (superior más baja) pese a pedir 'exactly the same height'."
+        "notas": "Original recuperado del PDF exportado desde Canva (1024x1536 px); sustituye a una captura de pantalla usada al principio. Franjas de distinto alto (superior más baja) pese a pedir 'exactly the same height'."
       },
       "bebe": {
         "orden": 3,
@@ -997,12 +997,12 @@
         "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": "1000x1500",
+        "resolucion": "1024x1536",
         "formato": "PNG",
         "version": "v2",
         "fecha_generacion": "2026-12-18",
         "prompt_usado": "Prompt de La Luna con cara dormida y media luna blanca recortada en el lado derecho; etiqueta añadida después con herramientas/etiquetar.py.",
-        "notas": "v1 (círculo negro con cara dormida, sin media luna) descartada por parecer un emoji; v2 añade la media luna recortada. Franja superior más baja que la inferior (110 px frente a 163 px)."
+        "notas": "v1 (círculo negro con cara dormida, sin media luna) descartada por parecer un emoji; v2 añade la media luna recortada. Original recuperado del PDF exportado desde Canva (1024x1536 px). Franja superior más baja que la inferior (112 px frente a 167 px), igual que en el resto del mazo."
       },
       "bebe": {
         "orden": 2,
@@ -1143,19 +1143,19 @@
         "inferior": "EL MUNDO"
       },
       "registro": {
-        "estado": "pendiente",
-        "archivo_original": null,
-        "archivo_final": null,
-        "generador": null,
-        "modelo": null,
+        "estado": "generada",
+        "archivo_original": "originales/04_21_el-mundo_v1.png",
+        "archivo_final": "finales/04_21_el-mundo_v1.png",
+        "generador": "No verificado",
+        "modelo": "No verificado",
         "seed": null,
         "id_generacion": null,
-        "resolucion": null,
-        "formato": null,
-        "version": null,
-        "fecha_generacion": null,
-        "prompt_usado": null,
-        "notas": null
+        "resolucion": "1024x1536",
+        "formato": "PNG",
+        "version": "v1",
+        "fecha_generacion": "2026-12-18",
+        "prompt_usado": "Prompt de El Mundo (anillo hueco con corazón central) con la variante de cara sonriente en el corazón; etiqueta añadida después con herramientas/etiquetar.py.",
+        "notas": "Original recuperado del PDF exportado desde Canva (1024x1536 px). Franja superior más baja que la inferior, igual que el resto del mazo."
       },
       "bebe": {
         "orden": 4,
@@ -1166,11 +1166,11 @@
           "negro",
           "blanco"
         ],
-        "simbolo": "un círculo grande y grueso con un corazón en el centro",
-        "simbolo_en": "a large thick circle with a heart in the center",
+        "simbolo": "un anillo circular negro, grande y grueso (hueco, blanco por dentro), con un corazón negro sólido y grande en el centro, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca)",
+        "simbolo_en": "a large thick black circle ring (hollow, white inside) with one large solid black heart in its center, the heart has a very simple smiling face (two white dot eyes, one curved white smile)",
         "frase_padres": "El Mundo: todo un mundo te espera, y aquí estamos.",
-        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un círculo grande y grueso con un corazón en el centro. Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
-        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large thick circle with a heart in the center. Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
+        "prompt_es": "Tarjeta de tarot vertical 2:3 para bebé, fondo blanco puro, marco negro grueso con esquinas redondeadas. Deja una franja blanca vacía arriba y otra abajo, de cerca del 12 % de la altura cada una y ambas exactamente del mismo alto, sin texto, cada una separada del área central por una línea negra gruesa. Al centro: un anillo circular negro, grande y grueso (hueco, blanco por dentro), con un corazón negro sólido y grande en el centro, con una cara muy simple (dos puntos blancos como ojos, una sonrisa curva blanca). Formas planas, líneas gruesas y uniformes, máximo contraste, minimalista. Sin pestañas, sin líneas finas, sin sombras, sin degradados, sin texto, sin números.",
+        "prompt_en": "Vertical 2:3 tarot card for a baby, pure white background, thick black rounded frame. Leave an empty white band at the top and another at the bottom, each about 12% of the card height and both exactly the same height, with no text, each separated from the central area by a thick black horizontal line. Center: a large thick black circle ring (hollow, white inside) with one large solid black heart in its center, the heart has a very simple smiling face (two white dot eyes, one curved white smile). Flat shapes, thick uniform lines, maximum contrast, minimalist. No eyelashes, no thin lines, no shadows, no gradients, no text, no numbers."
       }
     },
     {

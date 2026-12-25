@@ -1,0 +1,16 @@
+﻿orden,carta,version,banda_sup_px,banda_inf_px,ancho_pct,alto_pct,sep_marco_mm,trazo_mm,avisos
+1,El Sol,v1,114,168,94.2,83.1,3.7,,"ancho fuera de 55-75 %, separación < 5 mm"
+2,La Luna,v2,113,168,68.1,58.4,21.7,3.2,trazo < 5 mm
+3,La Estrella,v1,113,169,87.8,69.8,8.3,,ancho fuera de 55-75 %
+4,El Mundo,v1,112,169,81.2,68.9,12.6,8.3,ancho fuera de 55-75 %
+5,La Rueda de la Fortuna,v3,112,169,78.2,65.0,14.8,8.5,ancho fuera de 55-75 %
+6,El Loco,v1,112,169,82.0,70.2,12.2,6.2,ancho fuera de 55-75 %
+7,El Mago,v3,109,177,69.4,89.1,7.6,,
+8,La Sacerdotisa,v2,112,169,78.2,67.6,14.8,5.3,ancho fuera de 55-75 %
+9,La Emperatriz,v1,109,175,80.3,82.4,12.6,,ancho fuera de 55-75 %
+10,El Emperador,v1,108,178,70.0,83.3,9.5,4.4,trazo < 5 mm
+11,El Hierofante,v1,109,167,39.6,90.8,6.5,11.7,ancho fuera de 55-75 %
+12,Los Enamorados,v1,108,176,92.6,70.2,4.8,4.6,"ancho fuera de 55-75 %, separación < 5 mm, trazo < 5 mm"
+13,El Carro,v1,108,174,87.4,63.1,8.6,5.9,ancho fuera de 55-75 %
+14,La Fuerza,v1,109,166,91.0,80.2,6.1,4.9,"ancho fuera de 55-75 %, trazo < 5 mm"
+15,El Ermitaño,v1,109,168,57.7,93.5,5.2,11.1,

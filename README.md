@@ -27,8 +27,19 @@ Menores incluidos: As, Tres, Seis, Diez y Reina de cada palo (Bastos = rojo, Cop
 - `descartadas/`: intentos que no se usaron (se conservan por si sirven de referencia).
 - `finales/`: versiones aprobadas.
 - `impresion/`: PDF por fase.
-- `herramientas/etiquetar.py`: añade número romano y nombre a una carta generada sin texto (`python etiquetar.py entrada.png "XVIII" "LA LUNA" salida.png`; requiere Python y Pillow).
+- `herramientas/construir_proyecto.py`: FUENTE ÚNICA DE VERDAD. Genera `tarot_bebe.json` y `tarot_bebe_prompts.csv`; no se editan a mano.
+- `herramientas/auditar.py`: mide franjas, ocupación, separación al marco y grosor del trazo de cada carta (`python herramientas/auditar.py 15`).
+- `herramientas/normalizar.py`: propone una plantilla fija (franjas iguales y caja óptica común) en `finales_normalizadas/`, con dos hojas de contacto.
+- `docs/`: guía de dirección de arte y símbolos pendientes.
+- `herramientas/etiquetar.py`: añade número romano y nombre a una carta generada sin texto (`python etiquetar.py entrada.png "XVIII" "LA LUNA" salida.png`; requiere Python y Pillow). Usa el mismo tamaño de letra en todo el mazo y parte el nombre en dos líneas si es largo.
+- `herramientas/dibujar_rueda.py`: dibuja La Rueda de la Fortuna con código (círculos exactos) sobre el marco de una carta existente.
+- `herramientas/dibujar_mano_mago.py`: sustituye la mano de El Mago por una geométrica dibujada con código.
+- `herramientas/dibujar_sacerdotisa.py`: dibuja La Sacerdotisa con código (columnas y luna con puntas redondeadas).
 - `diario.md`: bitácora de cuándo se mostró cada carta y cómo reaccionó.
+
+## Criterio de parada
+
+Si el bebé aparta la mirada, bosteza, se queja o se inquieta, se termina la sesión aunque toque esa carta. Las sesiones son cortas (unos segundos o pocos minutos), siempre con la voz del adulto y una pausa para esperar su respuesta. Las cartas son un ritual de mirada y voz; no se atribuyen beneficios de desarrollo demostrados.
 
 ## Formato de la carta
 
