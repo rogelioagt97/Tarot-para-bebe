@@ -29,7 +29,7 @@ def etiquetar(entrada, superior, inferior, salida):
     banda_inf = (g[-2][1] + 1, g[-1][0] - 1)    # entre la segunda línea y el marco inferior
     d = ImageDraw.Draw(im)
     alto = min(banda_sup[1] - banda_sup[0], banda_inf[1] - banda_inf[0])
-    tam = int(alto * 0.55)                       # tamaño estándar del mazo
+    tam = int(min(alto * 0.55, W * 0.06))        # tamaño estándar del mazo (no crece aunque las franjas sean más altas)
 
     def medir(texto, t):
         f = ImageFont.truetype(FUENTE, t); sp = max(4, t // 8)
