@@ -70,6 +70,7 @@ Para cada carta nueva: ¿silueta distinta?, ¿repite un símbolo?, ¿mismo nivel
 | 12 | Los Enamorados (VI) | v1 | generador | corazón y dos círculos, uno sólido y otro de contorno |
 | 13 | El Carro (VII) | v1 | generador | versión sencilla; la del toldo y la bandera se descartó |
 | 14 | La Fuerza (VIII) | v1 | generador | cara de león con melena de festones |
+| 15 | El Ermitaño (IX) | v1 | generador | aprobada con reservas: la llama parece una gota y el asa cerrada recuerda un frasco |
 | 15 | El Ermitaño (IX) | v1 | generador | **candidata**: la linterna puede leerse como frasco y la llama como gota |
 
 ## 8. Decisiones editoriales
